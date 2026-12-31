@@ -1,0 +1,5635 @@
+{
+  "generatedAt" : "2026-09-28T08:24:29Z",
+  "models" : [
+    {
+      "canonicalSlug" : "aion-labs/aion-2.0-20260223",
+      "contextLength" : 131072,
+      "displayName" : "AionLabs: Aion-2.0",
+      "id" : "aion-labs/aion-2.0",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "aion-labs/aion-3.0-20260707",
+      "contextLength" : 131072,
+      "displayName" : "AionLabs: Aion-3.0",
+      "id" : "aion-labs/aion-3.0",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "aion-labs/aion-3.0-mini-20260707",
+      "contextLength" : 131072,
+      "displayName" : "AionLabs: Aion-3.0-Mini",
+      "id" : "aion-labs/aion-3.0-mini",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "aion-labs/aion-3.5-20260923",
+      "contextLength" : 262144,
+      "displayName" : "AionLabs: Aion 3.5",
+      "id" : "aion-labs/aion-3.5",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "aion-labs/aion-3.5-mini-20260923",
+      "contextLength" : 262144,
+      "displayName" : "AionLabs: Aion 3.5 Mini",
+      "id" : "aion-labs/aion-3.5-mini",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "aion-labs/aion-rp-llama-3.1-8b",
+      "contextLength" : 32768,
+      "displayName" : "AionLabs: Aion-RP 1.0 (8B)",
+      "id" : "aion-labs/aion-rp-llama-3.1-8b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 29491,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "amazon/nova-2-lite-v1",
+      "contextLength" : 1000000,
+      "displayName" : "Amazon: Nova 2 Lite",
+      "id" : "amazon/nova-2-lite-v1",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "maxCompletionTokens" : 65535,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "amazon/nova-lite-v1",
+      "contextLength" : 300000,
+      "displayName" : "Amazon: Nova Lite 1.0",
+      "id" : "amazon/nova-lite-v1",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 5120,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "amazon/nova-micro-v1",
+      "contextLength" : 128000,
+      "displayName" : "Amazon: Nova Micro 1.0",
+      "id" : "amazon/nova-micro-v1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 5120,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "amazon/nova-premier-v1",
+      "contextLength" : 1000000,
+      "displayName" : "Amazon: Nova Premier 1.0",
+      "id" : "amazon/nova-premier-v1",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 32000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "amazon/nova-pro-v1",
+      "contextLength" : 300000,
+      "displayName" : "Amazon: Nova Pro 1.0",
+      "id" : "amazon/nova-pro-v1",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 5120,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthracite-org/magnum-v4-72b",
+      "contextLength" : 32768,
+      "displayName" : "Magnum v4 72B",
+      "id" : "anthracite-org/magnum-v4-72b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-5-fable-20260609",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Fable 5",
+      "id" : "anthropic/claude-fable-5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-fable-5.1-20260831",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Fable 5.1",
+      "id" : "anthropic/claude-fable-5.1",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-fable-5.1-20260831",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Fable 5.1 (batch)",
+      "id" : "anthropic/claude-fable-5.1:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-5-fable-20260609",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Fable 5 (batch)",
+      "id" : "anthropic/claude-fable-5:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.5-haiku-20251001",
+      "contextLength" : 200000,
+      "displayName" : "Anthropic: Claude Haiku 4.5",
+      "id" : "anthropic/claude-haiku-4.5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.5-haiku-20251001",
+      "contextLength" : 200000,
+      "displayName" : "Anthropic: Claude Haiku 4.5 (batch)",
+      "id" : "anthropic/claude-haiku-4.5:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.1-opus-20250805",
+      "contextLength" : 200000,
+      "displayName" : "Anthropic: Claude Opus 4.1",
+      "id" : "anthropic/claude-opus-4.1",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 32000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.1-opus-20250805",
+      "contextLength" : 200000,
+      "displayName" : "Anthropic: Claude Opus 4.1 (batch)",
+      "id" : "anthropic/claude-opus-4.1:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 32000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.5-opus-20251124",
+      "contextLength" : 200000,
+      "displayName" : "Anthropic: Claude Opus 4.5",
+      "id" : "anthropic/claude-opus-4.5",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.5-opus-20251124",
+      "contextLength" : 200000,
+      "displayName" : "Anthropic: Claude Opus 4.5 (batch)",
+      "id" : "anthropic/claude-opus-4.5:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.6-opus-20260205",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 4.6",
+      "id" : "anthropic/claude-opus-4.6",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.6-opus-20260205",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 4.6 (batch)",
+      "id" : "anthropic/claude-opus-4.6:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.7-opus-20260416",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 4.7",
+      "id" : "anthropic/claude-opus-4.7",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.7-opus-20260416",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 4.7 (batch)",
+      "id" : "anthropic/claude-opus-4.7:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.8-opus-20260528",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 4.8",
+      "id" : "anthropic/claude-opus-4.8",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.8-opus-20260528",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 4.8 (batch)",
+      "id" : "anthropic/claude-opus-4.8:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-opus-5-20260723",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 5",
+      "id" : "anthropic/claude-opus-5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-opus-5.5-20260921",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 5.5",
+      "id" : "anthropic/claude-opus-5.5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-opus-5.5-20260921",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 5.5 (batch)",
+      "id" : "anthropic/claude-opus-5.5:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-opus-5-20260723",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus 5 (batch)",
+      "id" : "anthropic/claude-opus-5:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4-sonnet-20250522",
+      "contextLength" : 200000,
+      "displayName" : "Anthropic: Claude Sonnet 4",
+      "id" : "anthropic/claude-sonnet-4",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.5-sonnet-20250929",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Sonnet 4.5",
+      "id" : "anthropic/claude-sonnet-4.5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.5-sonnet-20250929",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Sonnet 4.5 (batch)",
+      "id" : "anthropic/claude-sonnet-4.5:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.6-sonnet-20260217",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Sonnet 4.6",
+      "id" : "anthropic/claude-sonnet-4.6",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-4.6-sonnet-20260217",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Sonnet 4.6 (batch)",
+      "id" : "anthropic/claude-sonnet-4.6:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-sonnet-5-20260630",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Sonnet 5",
+      "id" : "anthropic/claude-sonnet-5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "anthropic/claude-sonnet-5-20260630",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Sonnet 5 (batch)",
+      "id" : "anthropic/claude-sonnet-5:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "arcee-ai/trinity-large-thinking",
+      "contextLength" : 262144,
+      "displayName" : "Arcee AI: Trinity Large Thinking",
+      "id" : "arcee-ai/trinity-large-thinking",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 80000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "baidu/ernie-4.5-vl-424b-a47b",
+      "contextLength" : 123000,
+      "displayName" : "Baidu: ERNIE 4.5 VL 424B A47B ",
+      "id" : "baidu/ernie-4.5-vl-424b-a47b",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 16000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "bytedance-seed/seed-1.6-20250625",
+      "contextLength" : 262144,
+      "displayName" : "ByteDance Seed: Seed 1.6",
+      "id" : "bytedance-seed/seed-1.6",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "bytedance-seed/seed-1.6-flash-20250625",
+      "contextLength" : 262144,
+      "displayName" : "ByteDance Seed: Seed 1.6 Flash",
+      "id" : "bytedance-seed/seed-1.6-flash",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "bytedance-seed/seed-2-1-turbo-20260810",
+      "contextLength" : 262144,
+      "displayName" : "ByteDance Seed: Seed 2.1 Turbo",
+      "id" : "bytedance-seed/seed-2-1-turbo",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "bytedance-seed/seed-2.0-code-20260730",
+      "contextLength" : 262144,
+      "displayName" : "ByteDance Seed: Seed-2.0-Code",
+      "id" : "bytedance-seed/seed-2.0-code",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "bytedance-seed/seed-2.0-lite-20260309",
+      "contextLength" : 262144,
+      "displayName" : "ByteDance Seed: Seed-2.0-Lite",
+      "id" : "bytedance-seed/seed-2.0-lite",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "bytedance-seed/seed-2.0-mini-20260224",
+      "contextLength" : 262144,
+      "displayName" : "ByteDance Seed: Seed-2.0-Mini",
+      "id" : "bytedance-seed/seed-2.0-mini",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "bytedance/ui-tars-1.5-7b",
+      "contextLength" : 128000,
+      "displayName" : "ByteDance: UI-TARS 7B ",
+      "id" : "bytedance/ui-tars-1.5-7b",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 2048,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "venice/uncensored",
+      "contextLength" : 128000,
+      "displayName" : "Venice: Uncensored",
+      "id" : "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "cohere/command-a-03-2025",
+      "contextLength" : 256000,
+      "displayName" : "Cohere: Command A",
+      "id" : "cohere/command-a",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "cohere/command-a-plus-05-2026",
+      "contextLength" : 192000,
+      "displayName" : "Cohere: Command A+",
+      "id" : "cohere/command-a-plus",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "cohere/command-r-08-2024",
+      "contextLength" : 128000,
+      "displayName" : "Cohere: Command R (08-2024)",
+      "id" : "cohere/command-r-08-2024",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "cohere/command-r-plus-08-2024",
+      "contextLength" : 128000,
+      "displayName" : "Cohere: Command R+ (08-2024)",
+      "id" : "cohere/command-r-plus-08-2024",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "cohere/command-r7b-12-2024",
+      "contextLength" : 128000,
+      "displayName" : "Cohere: Command R7B (12-2024)",
+      "id" : "cohere/command-r7b-12-2024",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "cohere/north-mini-code-20260617",
+      "contextLength" : 256000,
+      "displayName" : "Cohere: North Mini Code (free)",
+      "id" : "cohere/north-mini-code:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-chat-v3",
+      "contextLength" : 163840,
+      "displayName" : "DeepSeek: DeepSeek V3",
+      "id" : "deepseek/deepseek-chat",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-chat-v3-0324",
+      "contextLength" : 163840,
+      "displayName" : "DeepSeek: DeepSeek V3 0324",
+      "id" : "deepseek/deepseek-chat-v3-0324",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 147456,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-chat-v3.1",
+      "contextLength" : 163840,
+      "displayName" : "DeepSeek: DeepSeek V3.1",
+      "id" : "deepseek/deepseek-chat-v3.1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-r1",
+      "contextLength" : 64000,
+      "displayName" : "DeepSeek: R1",
+      "id" : "deepseek/deepseek-r1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-r1-0528",
+      "contextLength" : 163840,
+      "displayName" : "DeepSeek: R1 0528",
+      "id" : "deepseek/deepseek-r1-0528",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-r1-distill-llama-70b",
+      "contextLength" : 8192,
+      "displayName" : "DeepSeek: R1 Distill Llama 70B",
+      "id" : "deepseek/deepseek-r1-distill-llama-70b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 7372,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v3.1-terminus",
+      "contextLength" : 163840,
+      "displayName" : "DeepSeek: DeepSeek V3.1 Terminus",
+      "id" : "deepseek/deepseek-v3.1-terminus",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v3.2-20251201",
+      "contextLength" : 163840,
+      "displayName" : "DeepSeek: DeepSeek V3.2",
+      "id" : "deepseek/deepseek-v3.2",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v3.2-exp",
+      "contextLength" : 163840,
+      "displayName" : "DeepSeek: DeepSeek V3.2 Exp",
+      "id" : "deepseek/deepseek-v3.2-exp",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v4-flash-20260423",
+      "contextLength" : 1048576,
+      "displayName" : "DeepSeek: DeepSeek V4 Flash 0423",
+      "id" : "deepseek/deepseek-v4-flash",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v4-flash-20260731",
+      "contextLength" : 1310720,
+      "displayName" : "DeepSeek: DeepSeek V4 Flash 0731",
+      "id" : "deepseek/deepseek-v4-flash-0731",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v4-flash-vision-exp-20260821",
+      "contextLength" : 1048576,
+      "displayName" : "DeepSeek: DeepSeek V4 Flash Vision Exp",
+      "id" : "deepseek/deepseek-v4-flash-vision-exp",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 943717,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v4-pro-20260423",
+      "contextLength" : 1048576,
+      "displayName" : "DeepSeek: DeepSeek V4 Pro 0423",
+      "id" : "deepseek/deepseek-v4-pro",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 384000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v4-pro-20260813",
+      "contextLength" : 1048576,
+      "displayName" : "DeepSeek: DeepSeek V4 Pro 0813",
+      "id" : "deepseek/deepseek-v4-pro-0813",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v4.1-flash-20260910",
+      "contextLength" : 1048576,
+      "displayName" : "DeepSeek: DeepSeek V4.1 Flash",
+      "id" : "deepseek/deepseek-v4.1-flash",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "deepseek/deepseek-v4.1-flash-20260910",
+      "contextLength" : 1048576,
+      "displayName" : "DeepSeek: DeepSeek V4.1 Flash (batch)",
+      "id" : "deepseek/deepseek-v4.1-flash:batch",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "dots-studio/dots-3-note-preview-20260813",
+      "contextLength" : 512000,
+      "displayName" : "Dots Studio: Dots3-Note Preview (free)",
+      "id" : "dots-studio/dots-3-note-preview:free",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 460800,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "fireworks/ember-1-20260923",
+      "contextLength" : 1048576,
+      "displayName" : "Fireworks: Ember-1",
+      "id" : "fireworks/ember-1",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-2.5-flash",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 2.5 Flash",
+      "id" : "google/gemini-2.5-flash",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 65535,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-2.5-flash-image",
+      "contextLength" : 32768,
+      "displayName" : "Google: Nano Banana (Gemini 2.5 Flash Image)",
+      "id" : "google/gemini-2.5-flash-image",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-2.5-flash-lite",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 2.5 Flash Lite",
+      "id" : "google/gemini-2.5-flash-lite",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 65535,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-2.5-flash-lite",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 2.5 Flash Lite (batch)",
+      "id" : "google/gemini-2.5-flash-lite:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 65535,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-2.5-flash",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 2.5 Flash (batch)",
+      "id" : "google/gemini-2.5-flash:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 65535,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-2.5-pro",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 2.5 Pro",
+      "id" : "google/gemini-2.5-pro",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-2.5-pro-preview-06-05",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 2.5 Pro Preview 06-05",
+      "id" : "google/gemini-2.5-pro-preview",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-2.5-pro",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 2.5 Pro (batch)",
+      "id" : "google/gemini-2.5-pro:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3-flash-preview-20251217",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3 Flash Preview",
+      "id" : "google/gemini-3-flash-preview",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3-flash-preview-20251217",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3 Flash Preview (batch)",
+      "id" : "google/gemini-3-flash-preview:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3-pro-image-20260528",
+      "contextLength" : 131072,
+      "displayName" : "Google: Nano Banana Pro (Gemini 3 Pro Image)",
+      "id" : "google/gemini-3-pro-image",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3-pro-image-preview-20251120",
+      "contextLength" : 65536,
+      "displayName" : "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
+      "id" : "google/gemini-3-pro-image-preview",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-flash-image-20260528",
+      "contextLength" : 131072,
+      "displayName" : "Google: Nano Banana 2 (Gemini 3.1 Flash Image)",
+      "id" : "google/gemini-3.1-flash-image",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-flash-image-preview-20260226",
+      "contextLength" : 65536,
+      "displayName" : "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
+      "id" : "google/gemini-3.1-flash-image-preview",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 58982,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-flash-lite-20260507",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.1 Flash Lite",
+      "id" : "google/gemini-3.1-flash-lite",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-flash-lite-image-20260630",
+      "contextLength" : 65536,
+      "displayName" : "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+      "id" : "google/gemini-3.1-flash-lite-image",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 58982,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-flash-lite-preview-20260303",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.1 Flash Lite Preview",
+      "id" : "google/gemini-3.1-flash-lite-preview",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-flash-lite-20260507",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.1 Flash Lite (batch)",
+      "id" : "google/gemini-3.1-flash-lite:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-pro-preview-20260219",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.1 Pro Preview",
+      "id" : "google/gemini-3.1-pro-preview",
+      "inputModalities" : [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-pro-preview-customtools-20260219",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.1 Pro Preview Custom Tools",
+      "id" : "google/gemini-3.1-pro-preview-customtools",
+      "inputModalities" : [
+        "text",
+        "audio",
+        "image",
+        "video",
+        "file"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.1-pro-preview-20260219",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.1 Pro Preview (batch)",
+      "id" : "google/gemini-3.1-pro-preview:batch",
+      "inputModalities" : [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.5-flash-20260519",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.5 Flash",
+      "id" : "google/gemini-3.5-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.5-flash-lite-20260721",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.5 Flash Lite",
+      "id" : "google/gemini-3.5-flash-lite",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.5-flash-lite-20260721",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.5 Flash Lite (batch)",
+      "id" : "google/gemini-3.5-flash-lite:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.5-flash-20260519",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.5 Flash (batch)",
+      "id" : "google/gemini-3.5-flash:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.6-flash-20260721",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.6 Flash",
+      "id" : "google/gemini-3.6-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.6-flash-20260721",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.6 Flash (batch)",
+      "id" : "google/gemini-3.6-flash:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.7-flash-20260813",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.7 Flash",
+      "id" : "google/gemini-3.7-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.7-flash-20260813",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.7 Flash (batch)",
+      "id" : "google/gemini-3.7-flash:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.8-flash-20260902",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.8 Flash",
+      "id" : "google/gemini-3.8-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemini-3.8-flash-20260902",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini 3.8 Flash (batch)",
+      "id" : "google/gemini-3.8-flash:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemma-2-27b-it",
+      "contextLength" : 8192,
+      "displayName" : "Google: Gemma 2 27B",
+      "id" : "google/gemma-2-27b-it",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 2048,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemma-3-12b-it",
+      "contextLength" : 131072,
+      "displayName" : "Google: Gemma 3 12B",
+      "id" : "google/gemma-3-12b-it",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemma-3-27b-it",
+      "contextLength" : 131072,
+      "displayName" : "Google: Gemma 3 27B",
+      "id" : "google/gemma-3-27b-it",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemma-3-4b-it",
+      "contextLength" : 131072,
+      "displayName" : "Google: Gemma 3 4B",
+      "id" : "google/gemma-3-4b-it",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemma-4-26b-a4b-it-20260403",
+      "contextLength" : 262144,
+      "displayName" : "Google: Gemma 4 26B A4B ",
+      "id" : "google/gemma-4-26b-a4b-it",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemma-4-26b-a4b-it-20260403",
+      "contextLength" : 262144,
+      "displayName" : "Google: Gemma 4 26B A4B  (free)",
+      "id" : "google/gemma-4-26b-a4b-it:free",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemma-4-31b-it-20260402",
+      "contextLength" : 262144,
+      "displayName" : "Google: Gemma 4 31B",
+      "id" : "google/gemma-4-31b-it",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/gemma-4-31b-it-20260402",
+      "contextLength" : 262144,
+      "displayName" : "Google: Gemma 4 31B (free)",
+      "id" : "google/gemma-4-31b-it:free",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/lyria-3-clip-preview-20260330",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Lyria 3 Clip Preview",
+      "id" : "google/lyria-3-clip-preview",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "google/lyria-3-pro-preview-20260330",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Lyria 3 Pro Preview",
+      "id" : "google/lyria-3-pro-preview",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "gryphe/mythomax-l2-13b",
+      "contextLength" : 8192,
+      "displayName" : "MythoMax 13B",
+      "id" : "gryphe/mythomax-l2-13b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 3686,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "ibm-granite/granite-4.0-h-micro",
+      "contextLength" : 131000,
+      "displayName" : "IBM: Granite 4.0 Micro",
+      "id" : "ibm-granite/granite-4.0-h-micro",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117900,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "ibm-granite/granite-4.2-8b-20260831",
+      "contextLength" : 131072,
+      "displayName" : "IBM: Granite 4.2 8B",
+      "id" : "ibm-granite/granite-4.2-8b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inception/mercury-2-20260304",
+      "contextLength" : 128000,
+      "displayName" : "Inception: Mercury 2",
+      "id" : "inception/mercury-2",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 50000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inception/mercury-2.5-20260908",
+      "contextLength" : 260000,
+      "displayName" : "Inception: Mercury 2.5",
+      "id" : "inception/mercury-2.5",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inclusionai/ling-3.0-flash-20260723",
+      "contextLength" : 262144,
+      "displayName" : "inclusionAI: Ling 3.0 Flash",
+      "id" : "inclusionai/ling-3.0-flash",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inclusionai/ling-3.0-flash-fin-20260827",
+      "contextLength" : 262144,
+      "displayName" : "inclusionAI: Ling 3.0 Flash Fin",
+      "id" : "inclusionai/ling-3.0-flash-fin",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inclusionai/ling-3.0-flash-fin-20260827",
+      "contextLength" : 262144,
+      "displayName" : "inclusionAI: Ling 3.0 Flash Fin (free)",
+      "id" : "inclusionai/ling-3.0-flash-fin:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inclusionai/ling-3.0-flash-sante-20260904",
+      "contextLength" : 262144,
+      "displayName" : "inclusionAI: Ling 3.0 Flash Sante (free)",
+      "id" : "inclusionai/ling-3.0-flash-sante:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inclusionai/ling-3.0-flash-vl-20260910",
+      "contextLength" : 262144,
+      "displayName" : "inclusionAI: Ling 3.0 Flash VL",
+      "id" : "inclusionai/ling-3.0-flash-vl",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inference-net/schematron-v2-small-20260902",
+      "contextLength" : 128000,
+      "displayName" : "Inference.net: Schematron V2 Small",
+      "id" : "inference-net/schematron-v2-small",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "inference-net/schematron-v2-turbo-20260902",
+      "contextLength" : 128000,
+      "displayName" : "Inference.net: Schematron V2 Turbo",
+      "id" : "inference-net/schematron-v2-turbo",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "kwaipilot/kat-coder-pro-v2.5-20260710",
+      "contextLength" : 262144,
+      "displayName" : "Kwaipilot: KAT-Coder-Pro V2.5",
+      "id" : "kwaipilot/kat-coder-pro-v2.5",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "liquid/lfm-2.5-2.6b-20260811",
+      "contextLength" : 65536,
+      "displayName" : "LiquidAI: LFM2.5-2.6B (free)",
+      "id" : "liquid/lfm-2.5-2.6b:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mancer/weaver",
+      "contextLength" : 8000,
+      "displayName" : "Mancer: Weaver (alpha)",
+      "id" : "mancer/weaver",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 6000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meituan/longcat-2.0-20260720",
+      "contextLength" : 1048756,
+      "displayName" : "Meituan: LongCat 2.0",
+      "id" : "meituan/longcat-2.0",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 262144,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta-llama/llama-3.1-70b-instruct",
+      "contextLength" : 131072,
+      "displayName" : "Meta: Llama 3.1 70B Instruct",
+      "id" : "meta-llama/llama-3.1-70b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta-llama/llama-3.1-8b-instruct",
+      "contextLength" : 131072,
+      "displayName" : "Meta: Llama 3.1 8B Instruct",
+      "id" : "meta-llama/llama-3.1-8b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta-llama/llama-3.2-1b-instruct",
+      "contextLength" : 60000,
+      "displayName" : "Meta: Llama 3.2 1B Instruct",
+      "id" : "meta-llama/llama-3.2-1b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 54000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta-llama/llama-3.2-3b-instruct",
+      "contextLength" : 131072,
+      "displayName" : "Meta: Llama 3.2 3B Instruct",
+      "id" : "meta-llama/llama-3.2-3b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta-llama/llama-3.3-70b-instruct",
+      "contextLength" : 131072,
+      "displayName" : "Meta: Llama 3.3 70B Instruct",
+      "id" : "meta-llama/llama-3.3-70b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta-llama/llama-4-maverick-17b-128e-instruct",
+      "contextLength" : 1048576,
+      "displayName" : "Meta: Llama 4 Maverick",
+      "id" : "meta-llama/llama-4-maverick",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta-llama/llama-4-scout-17b-16e-instruct",
+      "contextLength" : 1310720,
+      "displayName" : "Meta: Llama 4 Scout",
+      "id" : "meta-llama/llama-4-scout",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta-llama/llama-guard-4-12b",
+      "contextLength" : 163840,
+      "displayName" : "Meta: Llama Guard 4 12B",
+      "id" : "meta-llama/llama-guard-4-12b",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta/muse-glimmer-30b-20260810",
+      "contextLength" : 131072,
+      "displayName" : "Meta: Muse Glimmer 30B",
+      "id" : "meta/muse-glimmer-30b",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta/muse-spark-1.1-20260709",
+      "contextLength" : 1048576,
+      "displayName" : "Meta: Muse Spark 1.1",
+      "id" : "meta/muse-spark-1.1",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta/muse-spark-1.2-20260805",
+      "contextLength" : 1048576,
+      "displayName" : "Meta: Muse Spark 1.2",
+      "id" : "meta/muse-spark-1.2",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta/muse-spark-1.2-contributor-20260805",
+      "contextLength" : 1048576,
+      "displayName" : "Meta: Muse Spark 1.2 Contributor",
+      "id" : "meta/muse-spark-1.2-contributor",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta/muse-spark-1.3-20260902",
+      "contextLength" : 1048576,
+      "displayName" : "Meta: Muse Spark 1.3",
+      "id" : "meta/muse-spark-1.3",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "meta/muse-spark-1.3-contributor-20260902",
+      "contextLength" : 1048576,
+      "displayName" : "Meta: Muse Spark 1.3 Contributor",
+      "id" : "meta/muse-spark-1.3-contributor",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "microsoft/phi-4",
+      "contextLength" : 16384,
+      "displayName" : "Microsoft: Phi 4",
+      "id" : "microsoft/phi-4",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 14745,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "microsoft/wizardlm-2-8x22b",
+      "contextLength" : 65535,
+      "displayName" : "WizardLM-2 8x22B",
+      "id" : "microsoft/wizardlm-2-8x22b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 8000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "minimax/minimax-01",
+      "contextLength" : 1000192,
+      "displayName" : "MiniMax: MiniMax-01",
+      "id" : "minimax/minimax-01",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 900172,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "minimax/minimax-m1",
+      "contextLength" : 1000000,
+      "displayName" : "MiniMax: MiniMax M1",
+      "id" : "minimax/minimax-m1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 40000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "minimax/minimax-m2",
+      "contextLength" : 204800,
+      "displayName" : "MiniMax: MiniMax M2",
+      "id" : "minimax/minimax-m2",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 176947,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "minimax/minimax-m2-her-20260123",
+      "contextLength" : 65536,
+      "displayName" : "MiniMax: MiniMax M2-her",
+      "id" : "minimax/minimax-m2-her",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 2048,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "minimax/minimax-m2.1",
+      "contextLength" : 204800,
+      "displayName" : "MiniMax: MiniMax M2.1",
+      "id" : "minimax/minimax-m2.1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "minimax/minimax-m2.5-20260211",
+      "contextLength" : 204800,
+      "displayName" : "MiniMax: MiniMax M2.5",
+      "id" : "minimax/minimax-m2.5",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "minimax/minimax-m2.7-20260318",
+      "contextLength" : 204800,
+      "displayName" : "MiniMax: MiniMax M2.7",
+      "id" : "minimax/minimax-m2.7",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "minimax/minimax-m3-20260531",
+      "contextLength" : 1048576,
+      "displayName" : "MiniMax: MiniMax M3",
+      "id" : "minimax/minimax-m3",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 512000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/codestral-2508",
+      "contextLength" : 256000,
+      "displayName" : "Mistral: Codestral 2508",
+      "id" : "mistralai/codestral-2508",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 204800,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/codestral-2508",
+      "contextLength" : 256000,
+      "displayName" : "Mistral: Codestral 2508 (batch)",
+      "id" : "mistralai/codestral-2508:batch",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 204800,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/devstral-2512",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Devstral 2 2512",
+      "id" : "mistralai/devstral-2512",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/ministral-14b-2512",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Ministral 3 14B 2512",
+      "id" : "mistralai/ministral-14b-2512",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/ministral-3b-2512",
+      "contextLength" : 131072,
+      "displayName" : "Mistral: Ministral 3 3B 2512",
+      "id" : "mistralai/ministral-3b-2512",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 104857,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/ministral-8b-2512",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Ministral 3 8B 2512",
+      "id" : "mistralai/ministral-8b-2512",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/ministral-8b-2512",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Ministral 3 8B 2512 (batch)",
+      "id" : "mistralai/ministral-8b-2512:batch",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-large",
+      "contextLength" : 128000,
+      "displayName" : "Mistral Large",
+      "id" : "mistralai/mistral-large",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 102400,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-large-2407",
+      "contextLength" : 131072,
+      "displayName" : "Mistral Large 2407",
+      "id" : "mistralai/mistral-large-2407",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 104857,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-large-2512",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Mistral Large 3 2512",
+      "id" : "mistralai/mistral-large-2512",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-large-2512",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Mistral Large 3 2512 (batch)",
+      "id" : "mistralai/mistral-large-2512:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-medium-3",
+      "contextLength" : 131072,
+      "displayName" : "Mistral: Mistral Medium 3",
+      "id" : "mistralai/mistral-medium-3",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 104857,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-medium-3.5-20260430",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Mistral Medium 3.5",
+      "id" : "mistralai/mistral-medium-3-5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-medium-3.5-20260430",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Mistral Medium 3.5 (batch)",
+      "id" : "mistralai/mistral-medium-3-5:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-medium-3.1",
+      "contextLength" : 131072,
+      "displayName" : "Mistral: Mistral Medium 3.1",
+      "id" : "mistralai/mistral-medium-3.1",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 104857,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-medium-3.1",
+      "contextLength" : 131072,
+      "displayName" : "Mistral: Mistral Medium 3.1 (batch)",
+      "id" : "mistralai/mistral-medium-3.1:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 104857,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-nemo",
+      "contextLength" : 131072,
+      "displayName" : "Mistral: Mistral Nemo",
+      "id" : "mistralai/mistral-nemo",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-saba-2502",
+      "contextLength" : 32768,
+      "displayName" : "Mistral: Saba",
+      "id" : "mistralai/mistral-saba",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 26214,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-small-24b-instruct-2501",
+      "contextLength" : 32768,
+      "displayName" : "Mistral: Mistral Small 3",
+      "id" : "mistralai/mistral-small-24b-instruct-2501",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-small-2603",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Mistral Small 4",
+      "id" : "mistralai/mistral-small-2603",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-small-2603",
+      "contextLength" : 262144,
+      "displayName" : "Mistral: Mistral Small 4 (batch)",
+      "id" : "mistralai/mistral-small-2603:batch",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 209715,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-small-3.1-24b-instruct-2503",
+      "contextLength" : 128000,
+      "displayName" : "Mistral: Mistral Small 3.1 24B",
+      "id" : "mistralai/mistral-small-3.1-24b-instruct",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 102400,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mistral-small-3.2-24b-instruct-2506",
+      "contextLength" : 256000,
+      "displayName" : "Mistral: Mistral Small 3.2 24B",
+      "id" : "mistralai/mistral-small-3.2-24b-instruct",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/mixtral-8x22b-instruct",
+      "contextLength" : 65536,
+      "displayName" : "Mistral: Mixtral 8x22B Instruct",
+      "id" : "mistralai/mixtral-8x22b-instruct",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 52428,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "mistralai/voxtral-small-24b-2507",
+      "contextLength" : 32768,
+      "displayName" : "Mistral: Voxtral Small 24B 2507",
+      "id" : "mistralai/voxtral-small-24b-2507",
+      "inputModalities" : [
+        "text",
+        "audio",
+        "file"
+      ],
+      "maxCompletionTokens" : 26214,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "moonshotai/kimi-k2",
+      "contextLength" : 131072,
+      "displayName" : "MoonshotAI: Kimi K2 0711",
+      "id" : "moonshotai/kimi-k2",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 98304,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "moonshotai/kimi-k2-0905",
+      "contextLength" : 262144,
+      "displayName" : "MoonshotAI: Kimi K2 0905",
+      "id" : "moonshotai/kimi-k2-0905",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 98304,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "moonshotai/kimi-k2-thinking-20251106",
+      "contextLength" : 262144,
+      "displayName" : "MoonshotAI: Kimi K2 Thinking",
+      "id" : "moonshotai/kimi-k2-thinking",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 98304,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "moonshotai/kimi-k2.5-0127",
+      "contextLength" : 262144,
+      "displayName" : "MoonshotAI: Kimi K2.5",
+      "id" : "moonshotai/kimi-k2.5",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "moonshotai/kimi-k2.6-20260420",
+      "contextLength" : 262144,
+      "displayName" : "MoonshotAI: Kimi K2.6",
+      "id" : "moonshotai/kimi-k2.6",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "moonshotai/kimi-k2.7-code-20260612",
+      "contextLength" : 262144,
+      "displayName" : "MoonshotAI: Kimi K2.7 Code",
+      "id" : "moonshotai/kimi-k2.7-code",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "moonshotai/kimi-k3-20260715",
+      "contextLength" : 1048576,
+      "displayName" : "MoonshotAI: Kimi K3",
+      "id" : "moonshotai/kimi-k3",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "moonshotai/kimi-k3-20260715",
+      "contextLength" : 1048576,
+      "displayName" : "MoonshotAI: Kimi K3 (batch)",
+      "id" : "moonshotai/kimi-k3:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "morph/morph-v3-fast",
+      "contextLength" : 81920,
+      "displayName" : "Morph: Morph V3 Fast",
+      "id" : "morph/morph-v3-fast",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 38000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "morph/morph-v3-large",
+      "contextLength" : 262144,
+      "displayName" : "Morph: Morph V3 Large",
+      "id" : "morph/morph-v3-large",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nousresearch/hermes-3-llama-3.1-405b",
+      "contextLength" : 131072,
+      "displayName" : "Nous: Hermes 3 405B Instruct",
+      "id" : "nousresearch/hermes-3-llama-3.1-405b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nousresearch/hermes-3-llama-3.1-70b",
+      "contextLength" : 131072,
+      "displayName" : "Nous: Hermes 3 70B Instruct",
+      "id" : "nousresearch/hermes-3-llama-3.1-70b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nousresearch/hermes-4-405b",
+      "contextLength" : 131072,
+      "displayName" : "Nous: Hermes 4 405B",
+      "id" : "nousresearch/hermes-4-405b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3-nano-30b-a3b",
+      "contextLength" : 262144,
+      "displayName" : "NVIDIA: Nemotron 3 Nano 30B A3B",
+      "id" : "nvidia/nemotron-3-nano-30b-a3b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
+      "contextLength" : 256000,
+      "displayName" : "NVIDIA: Nemotron 3 Nano Omni (free)",
+      "id" : "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "inputModalities" : [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3-super-120b-a12b-20230311",
+      "contextLength" : 262144,
+      "displayName" : "NVIDIA: Nemotron 3 Super",
+      "id" : "nvidia/nemotron-3-super-120b-a12b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3-super-120b-a12b-20230311",
+      "contextLength" : 262144,
+      "displayName" : "NVIDIA: Nemotron 3 Super (free)",
+      "id" : "nvidia/nemotron-3-super-120b-a12b:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "contextLength" : 262144,
+      "displayName" : "NVIDIA: Nemotron 3 Ultra",
+      "id" : "nvidia/nemotron-3-ultra-550b-a55b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 182520,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "contextLength" : 1000000,
+      "displayName" : "NVIDIA: Nemotron 3 Ultra (free)",
+      "id" : "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3.5-content-safety-20260604",
+      "contextLength" : 131072,
+      "displayName" : "NVIDIA: Nemotron 3.5 Content Safety",
+      "id" : "nvidia/nemotron-3.5-content-safety",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3.5-content-safety-20260604",
+      "contextLength" : 128000,
+      "displayName" : "NVIDIA: Nemotron 3.5 Content Safety (free)",
+      "id" : "nvidia/nemotron-3.5-content-safety:free",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3.5-lightning-20260807",
+      "contextLength" : 1000000,
+      "displayName" : "NVIDIA: Nemotron 3.5 Lightning",
+      "id" : "nvidia/nemotron-3.5-lightning",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "nvidia/nemotron-3.5-lightning-20260807",
+      "contextLength" : 1000000,
+      "displayName" : "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "id" : "nvidia/nemotron-3.5-lightning:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-3.5-turbo",
+      "contextLength" : 16385,
+      "displayName" : "OpenAI: GPT-3.5 Turbo",
+      "id" : "openai/gpt-3.5-turbo",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-3.5-turbo-0613",
+      "contextLength" : 4095,
+      "displayName" : "OpenAI: GPT-3.5 Turbo (older v0613)",
+      "id" : "openai/gpt-3.5-turbo-0613",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 3685,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-3.5-turbo-16k",
+      "contextLength" : 16385,
+      "displayName" : "OpenAI: GPT-3.5 Turbo 16k",
+      "id" : "openai/gpt-3.5-turbo-16k",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-3.5-turbo-instruct",
+      "contextLength" : 4095,
+      "displayName" : "OpenAI: GPT-3.5 Turbo Instruct",
+      "id" : "openai/gpt-3.5-turbo-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 3685,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-3.5-turbo",
+      "contextLength" : 16385,
+      "displayName" : "OpenAI: GPT-3.5 Turbo (batch)",
+      "id" : "openai/gpt-3.5-turbo:batch",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4",
+      "contextLength" : 8191,
+      "displayName" : "OpenAI: GPT-4",
+      "id" : "openai/gpt-4",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4-turbo",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4 Turbo",
+      "id" : "openai/gpt-4-turbo",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4-turbo",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4 Turbo (batch)",
+      "id" : "openai/gpt-4-turbo:batch",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4.1-2025-04-14",
+      "contextLength" : 1047576,
+      "displayName" : "OpenAI: GPT-4.1",
+      "id" : "openai/gpt-4.1",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4.1-mini-2025-04-14",
+      "contextLength" : 1047576,
+      "displayName" : "OpenAI: GPT-4.1 Mini",
+      "id" : "openai/gpt-4.1-mini",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4.1-mini-2025-04-14",
+      "contextLength" : 1047576,
+      "displayName" : "OpenAI: GPT-4.1 Mini (batch)",
+      "id" : "openai/gpt-4.1-mini:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4.1-nano-2025-04-14",
+      "contextLength" : 1047576,
+      "displayName" : "OpenAI: GPT-4.1 Nano",
+      "id" : "openai/gpt-4.1-nano",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4.1-nano-2025-04-14",
+      "contextLength" : 1047576,
+      "displayName" : "OpenAI: GPT-4.1 Nano (batch)",
+      "id" : "openai/gpt-4.1-nano:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4.1-2025-04-14",
+      "contextLength" : 1047576,
+      "displayName" : "OpenAI: GPT-4.1 (batch)",
+      "id" : "openai/gpt-4.1:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4o",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4o",
+      "id" : "openai/gpt-4o",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4o-2024-05-13",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4o (2024-05-13)",
+      "id" : "openai/gpt-4o-2024-05-13",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4o-2024-08-06",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4o (2024-08-06)",
+      "id" : "openai/gpt-4o-2024-08-06",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4o-2024-11-20",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4o (2024-11-20)",
+      "id" : "openai/gpt-4o-2024-11-20",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4o-mini",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4o-mini",
+      "id" : "openai/gpt-4o-mini",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4o-mini-2024-07-18",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4o-mini (2024-07-18)",
+      "id" : "openai/gpt-4o-mini-2024-07-18",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4o-mini",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4o-mini (batch)",
+      "id" : "openai/gpt-4o-mini:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-4o",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-4o (batch)",
+      "id" : "openai/gpt-4o:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-2025-08-07",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5",
+      "id" : "openai/gpt-5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-image",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 Image",
+      "id" : "openai/gpt-5-image",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-image-mini",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 Image Mini",
+      "id" : "openai/gpt-5-image-mini",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-mini-2025-08-07",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 Mini",
+      "id" : "openai/gpt-5-mini",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-mini-2025-08-07",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 Mini (batch)",
+      "id" : "openai/gpt-5-mini:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-nano-2025-08-07",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 Nano",
+      "id" : "openai/gpt-5-nano",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-nano-2025-08-07",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 Nano (batch)",
+      "id" : "openai/gpt-5-nano:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-pro-2025-10-06",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 Pro",
+      "id" : "openai/gpt-5-pro",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-pro-2025-10-06",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 Pro (batch)",
+      "id" : "openai/gpt-5-pro:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.1-20251113",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.1",
+      "id" : "openai/gpt-5.1",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.1-codex-20251113",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.1-Codex",
+      "id" : "openai/gpt-5.1-codex",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.1-codex-max-20251204",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.1-Codex-Max",
+      "id" : "openai/gpt-5.1-codex-max",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.1-codex-mini-20251113",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.1-Codex-Mini",
+      "id" : "openai/gpt-5.1-codex-mini",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.1-20251113",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.1 (batch)",
+      "id" : "openai/gpt-5.1:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.2-20251211",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.2",
+      "id" : "openai/gpt-5.2",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.2-chat-20251211",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT-5.2 Chat",
+      "id" : "openai/gpt-5.2-chat",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 32000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.2-codex-20260114",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.2-Codex",
+      "id" : "openai/gpt-5.2-codex",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.2-pro-20251211",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.2 Pro",
+      "id" : "openai/gpt-5.2-pro",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.2-pro-20251211",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.2 Pro (batch)",
+      "id" : "openai/gpt-5.2-pro:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.2-20251211",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.2 (batch)",
+      "id" : "openai/gpt-5.2:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.3-codex-20260224",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.3-Codex",
+      "id" : "openai/gpt-5.3-codex",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-20260305",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.4",
+      "id" : "openai/gpt-5.4",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-image-2-20260421",
+      "contextLength" : 272000,
+      "displayName" : "OpenAI: GPT-5.4 Image 2",
+      "id" : "openai/gpt-5.4-image-2",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-mini-20260317",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.4 Mini",
+      "id" : "openai/gpt-5.4-mini",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-mini-20260317",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.4 Mini (batch)",
+      "id" : "openai/gpt-5.4-mini:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-nano-20260317",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.4 Nano",
+      "id" : "openai/gpt-5.4-nano",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-nano-20260317",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5.4 Nano (batch)",
+      "id" : "openai/gpt-5.4-nano:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-pro-20260305",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.4 Pro",
+      "id" : "openai/gpt-5.4-pro",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-pro-20260305",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.4 Pro (batch)",
+      "id" : "openai/gpt-5.4-pro:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.4-20260305",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.4 (batch)",
+      "id" : "openai/gpt-5.4:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.5-20260423",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.5",
+      "id" : "openai/gpt-5.5",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.5-pro-20260423",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.5 Pro",
+      "id" : "openai/gpt-5.5-pro",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.5-pro-20260423",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.5 Pro (batch)",
+      "id" : "openai/gpt-5.5-pro:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.5-20260423",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.5 (batch)",
+      "id" : "openai/gpt-5.5:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-luna-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Luna",
+      "id" : "openai/gpt-5.6-luna",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-luna-pro-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Luna Pro",
+      "id" : "openai/gpt-5.6-luna-pro",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-luna-pro-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Luna Pro (batch)",
+      "id" : "openai/gpt-5.6-luna-pro:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-luna-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Luna (batch)",
+      "id" : "openai/gpt-5.6-luna:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-sol-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Sol",
+      "id" : "openai/gpt-5.6-sol",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-sol-pro-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Sol Pro",
+      "id" : "openai/gpt-5.6-sol-pro",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-sol-pro-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Sol Pro (batch)",
+      "id" : "openai/gpt-5.6-sol-pro:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-sol-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Sol (batch)",
+      "id" : "openai/gpt-5.6-sol:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-terra-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Terra",
+      "id" : "openai/gpt-5.6-terra",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-terra-pro-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Terra Pro",
+      "id" : "openai/gpt-5.6-terra-pro",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-terra-pro-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Terra Pro (batch)",
+      "id" : "openai/gpt-5.6-terra-pro:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5.6-terra-20260709",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-5.6 Terra (batch)",
+      "id" : "openai/gpt-5.6-terra:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-5-2025-08-07",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT-5 (batch)",
+      "id" : "openai/gpt-5:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-astra-20260903",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Astra",
+      "id" : "openai/gpt-6-astra",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-astra-pro-20260903",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Astra Pro",
+      "id" : "openai/gpt-6-astra-pro",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-astra-pro-20260903",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Astra Pro (batch)",
+      "id" : "openai/gpt-6-astra-pro:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-astra-20260903",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Astra (batch)",
+      "id" : "openai/gpt-6-astra:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-luna-20260922",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Luna",
+      "id" : "openai/gpt-6-luna",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-luna-pro-20260922",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Luna Pro",
+      "id" : "openai/gpt-6-luna-pro",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-luna-pro-20260922",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Luna Pro (batch)",
+      "id" : "openai/gpt-6-luna-pro:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-luna-20260922",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Luna (batch)",
+      "id" : "openai/gpt-6-luna:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-sol-20260922",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Sol",
+      "id" : "openai/gpt-6-sol",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-sol-pro-20260922",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Sol Pro",
+      "id" : "openai/gpt-6-sol-pro",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-sol-pro-20260922",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Sol Pro (batch)",
+      "id" : "openai/gpt-6-sol-pro:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-6-sol-20260922",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT-6 Sol (batch)",
+      "id" : "openai/gpt-6-sol:batch",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-audio",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT Audio",
+      "id" : "openai/gpt-audio",
+      "inputModalities" : [
+        "text",
+        "audio"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-audio-mini",
+      "contextLength" : 128000,
+      "displayName" : "OpenAI: GPT Audio Mini",
+      "id" : "openai/gpt-audio-mini",
+      "inputModalities" : [
+        "text",
+        "audio"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-chat-latest-20260505",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT Chat Latest",
+      "id" : "openai/gpt-chat-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-oss-120b",
+      "contextLength" : 131072,
+      "displayName" : "OpenAI: gpt-oss-120b",
+      "id" : "openai/gpt-oss-120b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-oss-120b",
+      "contextLength" : 131072,
+      "displayName" : "OpenAI: gpt-oss-120b (batch)",
+      "id" : "openai/gpt-oss-120b:batch",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-oss-20b",
+      "contextLength" : 131072,
+      "displayName" : "OpenAI: gpt-oss-20b",
+      "id" : "openai/gpt-oss-20b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-oss-20b",
+      "contextLength" : 131072,
+      "displayName" : "OpenAI: gpt-oss-20b (batch)",
+      "id" : "openai/gpt-oss-20b:batch",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/gpt-oss-safeguard-20b",
+      "contextLength" : 131072,
+      "displayName" : "OpenAI: gpt-oss-safeguard-20b",
+      "id" : "openai/gpt-oss-safeguard-20b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o1-2024-12-17",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o1",
+      "id" : "openai/o1",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o1-pro",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o1-pro",
+      "id" : "openai/o1-pro",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o3-2025-04-16",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o3",
+      "id" : "openai/o3",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o3-mini-2025-01-31",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o3 Mini",
+      "id" : "openai/o3-mini",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o3-mini-high-2025-01-31",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o3 Mini High",
+      "id" : "openai/o3-mini-high",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o3-mini-2025-01-31",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o3 Mini (batch)",
+      "id" : "openai/o3-mini:batch",
+      "inputModalities" : [
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o3-pro-2025-06-10",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o3 Pro",
+      "id" : "openai/o3-pro",
+      "inputModalities" : [
+        "text",
+        "file",
+        "image"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o3-2025-04-16",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o3 (batch)",
+      "id" : "openai/o3:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o4-mini-2025-04-16",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o4 Mini",
+      "id" : "openai/o4-mini",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o4-mini-high-2025-04-16",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o4 Mini High",
+      "id" : "openai/o4-mini-high",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openai/o4-mini-2025-04-16",
+      "contextLength" : 200000,
+      "displayName" : "OpenAI: o4 Mini (batch)",
+      "id" : "openai/o4-mini:batch",
+      "inputModalities" : [
+        "image",
+        "text",
+        "file"
+      ],
+      "maxCompletionTokens" : 100000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openrouter/auto",
+      "contextLength" : 2000000,
+      "displayName" : "Auto Router",
+      "id" : "openrouter/auto",
+      "inputModalities" : [
+        "text",
+        "image",
+        "audio",
+        "file",
+        "video"
+      ],
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openrouter/auto-beta",
+      "contextLength" : 2000000,
+      "displayName" : "Auto Router (Beta)",
+      "id" : "openrouter/auto-beta",
+      "inputModalities" : [
+        "text",
+        "image",
+        "audio",
+        "file",
+        "video"
+      ],
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openrouter/bodybuilder",
+      "contextLength" : 128000,
+      "displayName" : "Body Builder (beta)",
+      "id" : "openrouter/bodybuilder",
+      "inputModalities" : [
+        "text"
+      ],
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openrouter/free",
+      "contextLength" : 200000,
+      "displayName" : "Free Models Router",
+      "id" : "openrouter/free",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openrouter/fusion",
+      "contextLength" : 1000000,
+      "displayName" : "OpenRouter: Fusion",
+      "id" : "openrouter/fusion",
+      "inputModalities" : [
+        "text"
+      ],
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "openrouter/pareto-code",
+      "contextLength" : 2000000,
+      "displayName" : "Pareto Code Router",
+      "id" : "openrouter/pareto-code",
+      "inputModalities" : [
+        "text"
+      ],
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "perceptron/perceptron-mk1-20260512",
+      "contextLength" : 32768,
+      "displayName" : "Perceptron: Perceptron Mk1",
+      "id" : "perceptron/perceptron-mk1",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "perceptron/perceptron-mk1.5-20260925",
+      "contextLength" : 36864,
+      "displayName" : "Perceptron: Perceptron Mk1.5",
+      "id" : "perceptron/perceptron-mk1.5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "perplexity/sonar",
+      "contextLength" : 127072,
+      "displayName" : "Perplexity: Sonar",
+      "id" : "perplexity/sonar",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 114364,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "perplexity/sonar-deep-research",
+      "contextLength" : 128000,
+      "displayName" : "Perplexity: Sonar Deep Research",
+      "id" : "perplexity/sonar-deep-research",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 115200,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "perplexity/sonar-pro",
+      "contextLength" : 200000,
+      "displayName" : "Perplexity: Sonar Pro",
+      "id" : "perplexity/sonar-pro",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 8000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "perplexity/sonar-pro-search",
+      "contextLength" : 200000,
+      "displayName" : "Perplexity: Sonar Pro Search",
+      "id" : "perplexity/sonar-pro-search",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 8000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "perplexity/sonar-reasoning-pro",
+      "contextLength" : 128000,
+      "displayName" : "Perplexity: Sonar Reasoning Pro",
+      "id" : "perplexity/sonar-reasoning-pro",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 115200,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "poolside/laguna-s-2.1-20260720",
+      "contextLength" : 1048576,
+      "displayName" : "Poolside: Laguna S 2.1",
+      "id" : "poolside/laguna-s-2.1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "poolside/laguna-s-2.1-20260720",
+      "contextLength" : 262144,
+      "displayName" : "Poolside: Laguna S 2.1 (free)",
+      "id" : "poolside/laguna-s-2.1:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "poolside/laguna-xs-2.1-20260625",
+      "contextLength" : 262144,
+      "displayName" : "Poolside: Laguna XS 2.1",
+      "id" : "poolside/laguna-xs-2.1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "poolside/laguna-xs-2.1-20260625",
+      "contextLength" : 262144,
+      "displayName" : "Poolside: Laguna XS 2.1 (free)",
+      "id" : "poolside/laguna-xs-2.1:free",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "prism-ml/ternary-bonsai-2-27b-20260918",
+      "contextLength" : 262144,
+      "displayName" : "PrismML: Ternary Bonsai 2 27B",
+      "id" : "prism-ml/ternary-bonsai-2-27b",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen-2.5-72b-instruct",
+      "contextLength" : 32768,
+      "displayName" : "Qwen2.5 72B Instruct",
+      "id" : "qwen/qwen-2.5-72b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen-2.5-7b-instruct",
+      "contextLength" : 32768,
+      "displayName" : "Qwen: Qwen2.5 7B Instruct",
+      "id" : "qwen/qwen-2.5-7b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 29491,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen-2.5-coder-32b-instruct",
+      "contextLength" : 32768,
+      "displayName" : "Qwen2.5 Coder 32B Instruct",
+      "id" : "qwen/qwen-2.5-coder-32b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 29491,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen-plus-2025-01-25",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen-Plus",
+      "id" : "qwen/qwen-plus",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen-plus-2025-07-28",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen Plus 0728",
+      "id" : "qwen/qwen-plus-2025-07-28",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen2.5-vl-72b-instruct",
+      "contextLength" : 128000,
+      "displayName" : "Qwen: Qwen2.5 VL 72B Instruct",
+      "id" : "qwen/qwen2.5-vl-72b-instruct",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 115200,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-14b-04-28",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 14B",
+      "id" : "qwen/qwen3-14b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-235b-a22b-04-28",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 235B A22B",
+      "id" : "qwen/qwen3-235b-a22b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-235b-a22b-07-25",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 235B A22B Instruct 2507",
+      "id" : "qwen/qwen3-235b-a22b-2507",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-235b-a22b-thinking-2507",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 235B A22B Thinking 2507",
+      "id" : "qwen/qwen3-235b-a22b-thinking-2507",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-30b-a3b-04-28",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 30B A3B",
+      "id" : "qwen/qwen3-30b-a3b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-30b-a3b-instruct-2507",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 30B A3B Instruct 2507",
+      "id" : "qwen/qwen3-30b-a3b-instruct-2507",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-30b-a3b-thinking-2507",
+      "contextLength" : 81920,
+      "displayName" : "Qwen: Qwen3 30B A3B Thinking 2507",
+      "id" : "qwen/qwen3-30b-a3b-thinking-2507",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-32b-04-28",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 32B",
+      "id" : "qwen/qwen3-32b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-8b-04-28",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 8B",
+      "id" : "qwen/qwen3-8b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-coder-480b-a35b-07-25",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 Coder 480B A35B",
+      "id" : "qwen/qwen3-coder",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-coder-30b-a3b-instruct",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 Coder 30B A3B Instruct",
+      "id" : "qwen/qwen3-coder-30b-a3b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-coder-flash",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3 Coder Flash",
+      "id" : "qwen/qwen3-coder-flash",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-coder-next-2025-02-03",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 Coder Next",
+      "id" : "qwen/qwen3-coder-next",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-coder-plus",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3 Coder Plus",
+      "id" : "qwen/qwen3-coder-plus",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-max",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 Max",
+      "id" : "qwen/qwen3-max",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-max-thinking-20260123",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 Max Thinking",
+      "id" : "qwen/qwen3-max-thinking",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-next-80b-a3b-instruct-2509",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 Next 80B A3B Instruct",
+      "id" : "qwen/qwen3-next-80b-a3b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-next-80b-a3b-thinking-2509",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 Next 80B A3B Thinking",
+      "id" : "qwen/qwen3-next-80b-a3b-thinking",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-vl-235b-a22b-instruct",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 VL 235B A22B Instruct",
+      "id" : "qwen/qwen3-vl-235b-a22b-instruct",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-vl-235b-a22b-thinking",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 VL 235B A22B Thinking",
+      "id" : "qwen/qwen3-vl-235b-a22b-thinking",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-vl-30b-a3b-instruct",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 VL 30B A3B Instruct",
+      "id" : "qwen/qwen3-vl-30b-a3b-instruct",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-vl-30b-a3b-thinking",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 VL 30B A3B Thinking",
+      "id" : "qwen/qwen3-vl-30b-a3b-thinking",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-vl-32b-instruct",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 VL 32B Instruct",
+      "id" : "qwen/qwen3-vl-32b-instruct",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-vl-8b-instruct",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3 VL 8B Instruct",
+      "id" : "qwen/qwen3-vl-8b-instruct",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3-vl-8b-thinking",
+      "contextLength" : 131072,
+      "displayName" : "Qwen: Qwen3 VL 8B Thinking",
+      "id" : "qwen/qwen3-vl-8b-thinking",
+      "inputModalities" : [
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.5-122b-a10b-20260224",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.5-122B-A10B",
+      "id" : "qwen/qwen3.5-122b-a10b",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.5-27b-20260224",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.5-27B",
+      "id" : "qwen/qwen3.5-27b",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.5-35b-a3b-20260224",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.5-35B-A3B",
+      "id" : "qwen/qwen3.5-35b-a3b",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.5-397b-a17b-20260216",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.5 397B A17B",
+      "id" : "qwen/qwen3.5-397b-a17b",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.5-9b-20260310",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.5-9B",
+      "id" : "qwen/qwen3.5-9b",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.5-flash-20260224",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.5-Flash",
+      "id" : "qwen/qwen3.5-flash-02-23",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.5-plus-20260216",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.5 Plus 2026-02-15",
+      "id" : "qwen/qwen3.5-plus-02-15",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.5-plus-20260420",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.5 Plus 2026-04-20",
+      "id" : "qwen/qwen3.5-plus-20260420",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.6-27b-20260422",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.6 27B",
+      "id" : "qwen/qwen3.6-27b",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 81920,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.6-35b-a3b-20260415",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.6 35B A3B",
+      "id" : "qwen/qwen3.6-35b-a3b",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.6-flash",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.6 Flash",
+      "id" : "qwen/qwen3.6-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.6-max-preview-20260420",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.6 Max Preview",
+      "id" : "qwen/qwen3.6-max-preview",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.6-plus-04-02",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.6 Plus",
+      "id" : "qwen/qwen3.6-plus",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.7-flash-20260727",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.7 Flash",
+      "id" : "qwen/qwen3.7-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.7-max-20260520",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.7 Max",
+      "id" : "qwen/qwen3.7-max",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.7-plus-20260602",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.7 Plus",
+      "id" : "qwen/qwen3.7-plus",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.8-2.4t-a95b-20260812",
+      "contextLength" : 1048576,
+      "displayName" : "Qwen: Qwen3.8 2.4T A95B",
+      "id" : "qwen/qwen3.8-2.4t-a95b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.8-27b-20260814",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.8 27B",
+      "id" : "qwen/qwen3.8-27b",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.8-27b-20260814",
+      "contextLength" : 262144,
+      "displayName" : "Qwen: Qwen3.8 27B (free)",
+      "id" : "qwen/qwen3.8-27b:free",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.8-flash-20260826",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.8 Flash",
+      "id" : "qwen/qwen3.8-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.8-max-20260902",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.8 Max (0902)",
+      "id" : "qwen/qwen3.8-max-0902",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.8-max-prime-20260923",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.8 Max Prime",
+      "id" : "qwen/qwen3.8-max-prime",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "qwen/qwen3.8-omni-flash-20260918",
+      "contextLength" : 1000000,
+      "displayName" : "Qwen: Qwen3.8 Omni Flash",
+      "id" : "qwen/qwen3.8-omni-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "rekaai/reka-edge-2603",
+      "contextLength" : 16384,
+      "displayName" : "Reka Edge",
+      "id" : "rekaai/reka-edge",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 14745,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "rekaai/reka-flash-3",
+      "contextLength" : 65536,
+      "displayName" : "Reka Flash 3",
+      "id" : "rekaai/reka-flash-3",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 58982,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "relace/relace-apply-3",
+      "contextLength" : 256000,
+      "displayName" : "Relace: Relace Apply 3",
+      "id" : "relace/relace-apply-3",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "relace/relace-search-20251208",
+      "contextLength" : 256000,
+      "displayName" : "Relace: Relace Search",
+      "id" : "relace/relace-search",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "sakana/fugu-max-20260911",
+      "contextLength" : 1000000,
+      "displayName" : "Sakana: Fugu Max",
+      "id" : "sakana/fugu-max",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "sakana/fugu-ultra-20260615",
+      "contextLength" : 1000000,
+      "displayName" : "Sakana: Fugu Ultra",
+      "id" : "sakana/fugu-ultra",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "sakana/fugu-ultra-v2-20260911",
+      "contextLength" : 1000000,
+      "displayName" : "Sakana: Fugu Ultra v2",
+      "id" : "sakana/fugu-ultra-v2",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "sakana/namazu-20260811",
+      "contextLength" : 262144,
+      "displayName" : "Sakana: Sakana Namazu",
+      "id" : "sakana/sakana-namazu",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "sao10k/l3-lunaris-8b",
+      "contextLength" : 8192,
+      "displayName" : "Sao10K: Llama 3 8B Lunaris",
+      "id" : "sao10k/l3-lunaris-8b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 7372,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "sao10k/l3.1-euryale-70b",
+      "contextLength" : 131072,
+      "displayName" : "Sao10K: Llama 3.1 Euryale 70B v2.2",
+      "id" : "sao10k/l3.1-euryale-70b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "sao10k/l3.3-euryale-70b-v2.3",
+      "contextLength" : 131072,
+      "displayName" : "Sao10K: Llama 3.3 Euryale 70B",
+      "id" : "sao10k/l3.3-euryale-70b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "stealth/space-bunny-alpha",
+      "contextLength" : 1000000,
+      "displayName" : "Space Bunny Alpha",
+      "id" : "stealth/space-bunny-alpha",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 524288,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "stepfun/step-3.5-flash",
+      "contextLength" : 262144,
+      "displayName" : "StepFun: Step 3.5 Flash",
+      "id" : "stepfun/step-3.5-flash",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "stepfun/step-3.7-flash-20260528",
+      "contextLength" : 262144,
+      "displayName" : "StepFun: Step 3.7 Flash",
+      "id" : "stepfun/step-3.7-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 230400,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "tencent/hunyuan-a13b-instruct",
+      "contextLength" : 131072,
+      "displayName" : "Tencent: Hunyuan A13B Instruct",
+      "id" : "tencent/hunyuan-a13b-instruct",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "tencent/hy-mt2-1.8b-20260521",
+      "contextLength" : 8192,
+      "displayName" : "Tencent: Hy-MT2-1.8B",
+      "id" : "tencent/hy-mt2-1.8b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "tencent/hy-mt2-30b-a3b-20260521",
+      "contextLength" : 8192,
+      "displayName" : "Tencent: Hy-MT2-30B-A3B",
+      "id" : "tencent/hy-mt2-30b-a3b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "tencent/hy-mt2-7b-20260521",
+      "contextLength" : 8192,
+      "displayName" : "Tencent: Hy-MT2-7B",
+      "id" : "tencent/hy-mt2-7b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 4096,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "tencent/hy3-20260706",
+      "contextLength" : 262144,
+      "displayName" : "Tencent: Hy3",
+      "id" : "tencent/hy3",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "tencent/hy3-preview-20260421",
+      "contextLength" : 262144,
+      "displayName" : "Tencent: Hy3 preview",
+      "id" : "tencent/hy3-preview",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 235929,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "tencent/hy4-preview-20260827",
+      "contextLength" : 1048576,
+      "displayName" : "Tencent: Hy4 preview",
+      "id" : "tencent/hy4-preview",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "thedrummer/cydonia-24b-v4.1",
+      "contextLength" : 131072,
+      "displayName" : "TheDrummer: Cydonia 24B V4.1",
+      "id" : "thedrummer/cydonia-24b-v4.1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "thedrummer/skyfall-36b-v2",
+      "contextLength" : 32768,
+      "displayName" : "TheDrummer: Skyfall 36B V2",
+      "id" : "thedrummer/skyfall-36b-v2",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 29491,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "thedrummer/unslopnemo-12b",
+      "contextLength" : 1024000,
+      "displayName" : "TheDrummer: UnslopNemo 12B",
+      "id" : "thedrummer/unslopnemo-12b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 819200,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "thinkingmachines/inkling-20260715",
+      "contextLength" : 524288,
+      "displayName" : "Thinking Machines: Inkling",
+      "id" : "thinkingmachines/inkling",
+      "inputModalities" : [
+        "text",
+        "image",
+        "audio"
+      ],
+      "maxCompletionTokens" : 471859,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "thinkingmachines/inkling-small-20260730",
+      "contextLength" : 524288,
+      "displayName" : "Thinking Machines: Inkling Small",
+      "id" : "thinkingmachines/inkling-small",
+      "inputModalities" : [
+        "text",
+        "image",
+        "audio"
+      ],
+      "maxCompletionTokens" : 262144,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "thinkingmachines/inkling-small-20260730",
+      "contextLength" : 1048576,
+      "displayName" : "Thinking Machines: Inkling Small (free)",
+      "id" : "thinkingmachines/inkling-small:free",
+      "inputModalities" : [
+        "text",
+        "image",
+        "audio"
+      ],
+      "maxCompletionTokens" : 262144,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "thinkingmachines/inkling-20260715",
+      "contextLength" : 1048576,
+      "displayName" : "Thinking Machines: Inkling (free)",
+      "id" : "thinkingmachines/inkling:free",
+      "inputModalities" : [
+        "text",
+        "image",
+        "audio"
+      ],
+      "maxCompletionTokens" : 262144,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "typesafe/jev-router",
+      "contextLength" : 1000000,
+      "displayName" : "TypeSafe: Jev Router",
+      "id" : "typesafe/jev-router",
+      "inputModalities" : [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "unbiased/pareto-20260917",
+      "contextLength" : 262144,
+      "displayName" : "Pareto",
+      "id" : "unbiased/pareto",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "undi95/remm-slerp-l2-13b",
+      "contextLength" : 6144,
+      "displayName" : "ReMM SLERP 13B",
+      "id" : "undi95/remm-slerp-l2-13b",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 5529,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "upstage/solar-mini4-20260922",
+      "contextLength" : 524288,
+      "displayName" : "Upstage: Solar Mini 4",
+      "id" : "upstage/solar-mini4",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "upstage/solar-pro-3",
+      "contextLength" : 131072,
+      "displayName" : "Upstage: Solar Pro 3",
+      "id" : "upstage/solar-pro-3",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "upstage/solar-pro4-20260810",
+      "contextLength" : 524288,
+      "displayName" : "Upstage: Solar Pro 4",
+      "id" : "upstage/solar-pro4",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "writer/palmyra-x5-20250428",
+      "contextLength" : 1040000,
+      "displayName" : "Writer: Palmyra X5",
+      "id" : "writer/palmyra-x5",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 8192,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "x-ai/grok-4.20-20260309",
+      "contextLength" : 2000000,
+      "displayName" : "SpaceXAI: Grok 4.20",
+      "id" : "x-ai/grok-4.20",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 1800000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "x-ai/grok-4.20-multi-agent-20260309",
+      "contextLength" : 2000000,
+      "displayName" : "SpaceXAI: Grok 4.20 Multi-Agent",
+      "id" : "x-ai/grok-4.20-multi-agent",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 1800000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "x-ai/grok-4.3-20260430",
+      "contextLength" : 1000000,
+      "displayName" : "SpaceXAI: Grok 4.3",
+      "id" : "x-ai/grok-4.3",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 900000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "x-ai/grok-4.3-20260430",
+      "contextLength" : 1000000,
+      "displayName" : "SpaceXAI: Grok 4.3 (batch)",
+      "id" : "x-ai/grok-4.3:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 900000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "x-ai/grok-4.5-20260708",
+      "contextLength" : 500000,
+      "displayName" : "SpaceXAI: Grok 4.5",
+      "id" : "x-ai/grok-4.5",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 450000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "x-ai/grok-4.6-20260810",
+      "contextLength" : 500000,
+      "displayName" : "SpaceXAI: Grok 4.6",
+      "id" : "x-ai/grok-4.6",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 450000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "x-ai/grok-4.7-20260916",
+      "contextLength" : 500000,
+      "displayName" : "SpaceXAI: Grok 4.7",
+      "id" : "x-ai/grok-4.7",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 450000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "x-ai/grok-build-0.1-20260520",
+      "contextLength" : 256000,
+      "displayName" : "SpaceXAI: Grok Build 0.1",
+      "id" : "x-ai/grok-build-0.1",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 230400,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "xiaomi/mimo-v2.5-20260422",
+      "contextLength" : 1050000,
+      "displayName" : "Xiaomi: MiMo-V2.5",
+      "id" : "xiaomi/mimo-v2.5",
+      "inputModalities" : [
+        "text",
+        "audio",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "xiaomi/mimo-v2.5-pro-20260422",
+      "contextLength" : 1050000,
+      "displayName" : "Xiaomi: MiMo-V2.5-Pro",
+      "id" : "xiaomi/mimo-v2.5-pro",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "xiaomi/mimo-v2.6-flash-20260921",
+      "contextLength" : 1048576,
+      "displayName" : "Xiaomi: MiMo-V2.6-Flash",
+      "id" : "xiaomi/mimo-v2.6-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "xiaomi/mimo-v2.6-pro-20260921",
+      "contextLength" : 1050000,
+      "displayName" : "Xiaomi: MiMo-V2.6-Pro",
+      "id" : "xiaomi/mimo-v2.6-pro",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "xiaomi/mimo-v2.6-pro-ultraspeed-20260921",
+      "contextLength" : 1048576,
+      "displayName" : "Xiaomi: MiMo-V2.6-Pro-UltraSpeed",
+      "id" : "xiaomi/mimo-v2.6-pro-ultraspeed",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "audio"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-4.5",
+      "contextLength" : 131072,
+      "displayName" : "Z.ai: GLM 4.5",
+      "id" : "z-ai/glm-4.5",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 98304,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-4.5-air",
+      "contextLength" : 131072,
+      "displayName" : "Z.ai: GLM 4.5 Air",
+      "id" : "z-ai/glm-4.5-air",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 98304,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-4.5v",
+      "contextLength" : 65536,
+      "displayName" : "Z.ai: GLM 4.5V",
+      "id" : "z-ai/glm-4.5v",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-4.6",
+      "contextLength" : 204800,
+      "displayName" : "Z.ai: GLM 4.6",
+      "id" : "z-ai/glm-4.6",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 16384,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-4.6-20251208",
+      "contextLength" : 131072,
+      "displayName" : "Z.ai: GLM 4.6V",
+      "id" : "z-ai/glm-4.6v",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 32768,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-4.7-20251222",
+      "contextLength" : 204800,
+      "displayName" : "Z.ai: GLM 4.7",
+      "id" : "z-ai/glm-4.7",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-4.7-flash-20260119",
+      "contextLength" : 200000,
+      "displayName" : "Z.ai: GLM 4.7 Flash",
+      "id" : "z-ai/glm-4.7-flash",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 117964,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5-20260211",
+      "contextLength" : 204800,
+      "displayName" : "Z.ai: GLM 5",
+      "id" : "z-ai/glm-5",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5-turbo-20260315",
+      "contextLength" : 202752,
+      "displayName" : "Z.ai: GLM 5 Turbo",
+      "id" : "z-ai/glm-5-turbo",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5.1-20260406",
+      "contextLength" : 204800,
+      "displayName" : "Z.ai: GLM 5.1",
+      "id" : "z-ai/glm-5.1",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5.2-20260616",
+      "contextLength" : 1048576,
+      "displayName" : "Z.ai: GLM 5.2",
+      "id" : "z-ai/glm-5.2",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5.3-20260816",
+      "contextLength" : 1310720,
+      "displayName" : "Z.ai: GLM 5.3",
+      "id" : "z-ai/glm-5.3",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 943717,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5.3-flash-20260826",
+      "contextLength" : 1310720,
+      "displayName" : "Z.ai: GLM 5.3 Flash",
+      "id" : "z-ai/glm-5.3-flash",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 943717,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5.3-flash-20260826",
+      "contextLength" : 1048576,
+      "displayName" : "Z.ai: GLM 5.3 Flash (batch)",
+      "id" : "z-ai/glm-5.3-flash:batch",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5.3-flashx-20260918",
+      "contextLength" : 1048576,
+      "displayName" : "Z.ai: GLM 5.3 FlashX",
+      "id" : "z-ai/glm-5.3-flashx",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5.3-prime-20260921",
+      "contextLength" : 1000000,
+      "displayName" : "Z.ai: GLM 5.3 Prime",
+      "id" : "z-ai/glm-5.3-prime",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5.3-20260816",
+      "contextLength" : 1048576,
+      "displayName" : "Z.ai: GLM 5.3 (batch)",
+      "id" : "z-ai/glm-5.3:batch",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "z-ai/glm-5v-turbo-20260401",
+      "contextLength" : 202752,
+      "displayName" : "Z.ai: GLM 5V Turbo",
+      "id" : "z-ai/glm-5v-turbo",
+      "inputModalities" : [
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 131072,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~anthropic/claude-fable-latest",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Fable Latest",
+      "id" : "~anthropic/claude-fable-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~anthropic/claude-haiku-latest",
+      "contextLength" : 200000,
+      "displayName" : "Anthropic: Claude Haiku Latest",
+      "id" : "~anthropic/claude-haiku-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 64000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~anthropic/claude-opus-latest",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Opus Latest",
+      "id" : "~anthropic/claude-opus-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~anthropic/claude-sonnet-latest",
+      "contextLength" : 1000000,
+      "displayName" : "Anthropic: Claude Sonnet Latest",
+      "id" : "~anthropic/claude-sonnet-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~deepseek/deepseek-flash-latest",
+      "contextLength" : 1048576,
+      "displayName" : "DeepSeek: DeepSeek Flash Latest",
+      "id" : "~deepseek/deepseek-flash-latest",
+      "inputModalities" : [
+        "text",
+        "image"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~deepseek/deepseek-pro-latest",
+      "contextLength" : 1048576,
+      "displayName" : "DeepSeek: DeepSeek Pro Latest",
+      "id" : "~deepseek/deepseek-pro-latest",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~deepseek/deepseek-v4-flash-latest",
+      "contextLength" : 1310720,
+      "displayName" : "DeepSeek: DeepSeek V4 Flash Latest",
+      "id" : "~deepseek/deepseek-v4-flash-latest",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~google/gemini-flash-latest",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini Flash Latest",
+      "id" : "~google/gemini-flash-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video",
+        "file",
+        "audio"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~google/gemini-pro-latest",
+      "contextLength" : 1048576,
+      "displayName" : "Google: Gemini Pro Latest",
+      "id" : "~google/gemini-pro-latest",
+      "inputModalities" : [
+        "audio",
+        "file",
+        "image",
+        "text",
+        "video"
+      ],
+      "maxCompletionTokens" : 65536,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~moonshotai/kimi-latest",
+      "contextLength" : 1048576,
+      "displayName" : "MoonshotAI: Kimi Latest",
+      "id" : "~moonshotai/kimi-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~openai/gpt-astra-latest",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT Astra Latest",
+      "id" : "~openai/gpt-astra-latest",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~openai/gpt-luna-latest",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT Luna Latest",
+      "id" : "~openai/gpt-luna-latest",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~openai/gpt-mini-latest",
+      "contextLength" : 400000,
+      "displayName" : "OpenAI: GPT Mini Latest",
+      "id" : "~openai/gpt-mini-latest",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~openai/gpt-sol-latest",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT Sol Latest",
+      "id" : "~openai/gpt-sol-latest",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~openai/gpt-terra-latest",
+      "contextLength" : 1050000,
+      "displayName" : "OpenAI: GPT Terra Latest",
+      "id" : "~openai/gpt-terra-latest",
+      "inputModalities" : [
+        "file",
+        "image",
+        "text"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~x-ai/grok-latest",
+      "contextLength" : 500000,
+      "displayName" : "xAI: Grok Latest",
+      "id" : "~x-ai/grok-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "file"
+      ],
+      "maxCompletionTokens" : 450000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~z-ai/glm-flash-latest",
+      "contextLength" : 1310720,
+      "displayName" : "Z.ai: GLM Flash Latest",
+      "id" : "~z-ai/glm-flash-latest",
+      "inputModalities" : [
+        "text",
+        "image",
+        "video"
+      ],
+      "maxCompletionTokens" : 128000,
+      "metadataSource" : "openRouter"
+    },
+    {
+      "canonicalSlug" : "~z-ai/glm-latest",
+      "contextLength" : 1310720,
+      "displayName" : "Z.ai: GLM Latest",
+      "id" : "~z-ai/glm-latest",
+      "inputModalities" : [
+        "text"
+      ],
+      "maxCompletionTokens" : 943718,
+      "metadataSource" : "openRouter"
+    }
+  ],
+  "schemaVersion" : 1,
+  "source" : "https://openrouter.ai/api/v1/models"
+}

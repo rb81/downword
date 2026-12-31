@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Downword
+GenericName=Markdown Editor
+Comment=A word-processor-style Markdown editor
+Exec=downword %F
+Icon=io.github.rb81.downword
+Terminal=false
+Categories=Office;TextEditor;Qt;
+MimeType=text/markdown;text/x-markdown;
+StartupWMClass=io.github.rb81.downword
