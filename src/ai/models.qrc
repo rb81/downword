@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/ai">
+        <file>openrouter-models.json</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,12 @@
+.local/
+build/
+build-*/
+.flatpak-builder/
+repo/
+*.flatpak
+.vscode/
+.idea/
+CMakeUserPresets.json
+*.user
+.DS_Store
+.env

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.rb81.downword</id>
+  <name>Downword</name>
+  <summary>A word-processor-style Markdown editor</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="io.github.rb81">
+    <name>Downword</name>
+  </developer>
+  <url type="homepage">https://downword.app</url>
+  <url type="vcs-browser">https://github.com/rb81/downword</url>
+  <url type="bugtracker">https://github.com/rb81/downword/issues</url>
+  <description>
+    <p>Downword edits plain Markdown files with the look and freedom of a word processor, while the file on disk stays plain Markdown.</p>
+    <ul>
+      <li>Tabbed editor with unsaved-changes guards and crash recovery</li>
+      <li>Rich rendering of headings, lists, tables, quotes, code and images</li>
+      <li>Workspace folder tree, cross-document search, and an optional writing assistant with your own AI provider keys</li>
+      <li>Spelling check, and export to PDF, Word or plain text</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.rb81.downword.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/rb81/downword/v0.1.0/packaging/screenshots/main.png</image>
+      <caption>Downword with a workspace and an open document</caption>
+    </screenshot>
+    <screenshot>
+      <image type="source" width="1280" height="800">https://raw.githubusercontent.com/rb81/downword/v0.1.0/packaging/screenshots/assistant.png</image>
+      <caption>The writing assistant pane</caption>
+    </screenshot>
+  </screenshots>
+  <provides>
+    <binary>downword</binary>
+  </provides>
+  <categories>
+    <category>Office</category>
+    <category>TextEditor</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.1.0" date="2026-12-10"/>
+  </releases>
+</component>
