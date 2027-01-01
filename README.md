@@ -191,6 +191,18 @@ runtime. It builds the Git tag and commit pinned in the manifest, not the
 current checkout. The final command disables network access for the test run;
 omit `--unshare=network` to test the writing assistant.
 
+Release bundles will be available for x86_64 and ARM64. Download the bundle for
+your architecture and install it with `flatpak install --user <file.flatpak>`.
+The KDE runtime must be available from a configured remote. To update, install
+the newer bundle; bundles do not provide automatic updates.
+
+To prepare a release, publish a tag matching the version in `CMakeLists.txt`,
+then run the **Prepare release** workflow with that tag. It tests the tagged
+commit and proposes the manifest pin update as a pull request. Allow GitHub
+Actions to create pull requests in the repository settings. When that change
+is merged, CI tests the tagged commit, builds both bundles, checks startup,
+and publishes the GitHub release with checksums.
+
 Settings are kept in
 `~/.var/app/io.github.rb81.downword/config/downword.app/Downword.conf`. While the
 app runs it works on a copy in memory-backed storage and writes that file in the

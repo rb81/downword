@@ -1,0 +1,133 @@
+name: Build and publish Flatpak
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - io.github.rb81.downword.yml
+
+permissions:
+  contents: read
+
+jobs:
+  source:
+    runs-on: ubuntu-26.04
+    outputs:
+      tag: ${{ steps.source.outputs.tag }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Verify release source
+        id: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          read -r tag commit < <(python3 tools/release_manifest.py read io.github.rb81.downword.yml)
+          test "$(git rev-parse --verify "refs/tags/$tag^{commit}")" = "$commit"
+          git merge-base --is-ancestor "$commit" HEAD
+          expected="project(Downword VERSION ${tag#v} LANGUAGES CXX)"
+          git show "$commit:CMakeLists.txt" | grep -Fx "$expected"
+          grep -Fx "$expected" CMakeLists.txt
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+
+  test:
+    needs: source
+    uses: ./.github/workflows/ci.yml
+    with:
+      ref: ${{ needs.source.outputs.tag }}
+
+  build:
+    needs: test
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - arch: x86_64
+            runner: ubuntu-26.04
+          - arch: aarch64
+            runner: ubuntu-26.04-arm
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - name: Verify release source
+        id: source
+        shell: bash
+        run: |
+          set -euo pipefail
+          read -r tag commit < <(python3 tools/release_manifest.py read io.github.rb81.downword.yml)
+          test "$(git rev-parse --verify "refs/tags/$tag^{commit}")" = "$commit"
+          git merge-base --is-ancestor "$commit" HEAD
+          expected="project(Downword VERSION ${tag#v} LANGUAGES CXX)"
+          git show "$commit:CMakeLists.txt" | grep -Fx "$expected"
+          grep -Fx "$expected" CMakeLists.txt
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+      - name: Install Flatpak tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y flatpak flatpak-builder
+      - name: Add runtime-only remote
+        run: |
+          printf 'deny *\nallow runtime/org.freedesktop.*\nallow runtime/org.kde.*\n' > runtime-filter
+          flatpak remote-add --user --if-not-exists --filter=runtime-filter \
+            flathub-dev https://dl.flathub.org/repo/flathub.flatpakrepo
+      - name: Build and install
+        run: |
+          flatpak-builder --force-clean --sandbox --user --install \
+            --install-deps-from=flathub-dev --repo=flatpak-repo \
+            flatpak-build io.github.rb81.downword.yml
+      - name: Check application startup
+        shell: bash
+        run: |
+          set +e
+          timeout 15s flatpak run --user --unshare=network --nofilesystem=host:reset \
+            --env=QT_QPA_PLATFORM=offscreen io.github.rb81.downword
+          result=$?
+          set -e
+          test "$result" -eq 124
+      - name: Create bundle
+        run: |
+          flatpak build-bundle --arch=${{ matrix.arch }} flatpak-repo \
+            "Downword-${{ steps.source.outputs.tag }}-${{ matrix.arch }}.flatpak" io.github.rb81.downword
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: flatpak-${{ matrix.arch }}
+          path: Downword-*.flatpak
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          pattern: flatpak-*
+          merge-multiple: true
+          path: bundles
+      - name: Publish release
+        shell: bash
+        run: |
+          set -euo pipefail
+          read -r tag commit < <(python3 tools/release_manifest.py read io.github.rb81.downword.yml)
+          test "$(git rev-parse --verify "refs/tags/$tag^{commit}")" = "$commit"
+          remote="$(git ls-remote origin "refs/tags/$tag^{}" | cut -f1)"
+          if [ -z "$remote" ]; then
+            remote="$(git ls-remote origin "refs/tags/$tag" | cut -f1)"
+          fi
+          test "$remote" = "$commit"
+          cd bundles
+          sha256sum "Downword-$tag-x86_64.flatpak" "Downword-$tag-aarch64.flatpak" > SHA256SUMS
+          gh release create "$tag" --verify-tag --draft \
+            --title "Downword $tag" --notes "Download the Flatpak for your architecture." \
+            "Downword-$tag-x86_64.flatpak" "Downword-$tag-aarch64.flatpak" SHA256SUMS
+          gh release edit "$tag" --draft=false

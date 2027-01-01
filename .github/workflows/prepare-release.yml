@@ -1,0 +1,68 @@
+name: Prepare release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published release tag, for example v0.1.1
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+    with:
+      ref: ${{ inputs.tag }}
+
+  manifest:
+    needs: test
+    runs-on: ubuntu-26.04
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      RELEASE_TAG: ${{ inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Propose release pins
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          commit="$(git rev-parse --verify "refs/tags/$RELEASE_TAG^{commit}")"
+          git merge-base --is-ancestor "$commit" origin/main
+          expected="project(Downword VERSION ${RELEASE_TAG#v} LANGUAGES CXX)"
+          git show "$commit:CMakeLists.txt" | grep -Fx "$expected"
+          python3 tools/release_manifest.py update io.github.rb81.downword.yml \
+            --tag "$RELEASE_TAG" --commit "$commit"
+          git diff --exit-code -- io.github.rb81.downword.yml && {
+            echo "Manifest already points to this release." >&2
+            exit 1
+          }
+          branch="release/manifest-$RELEASE_TAG"
+          if git ls-remote --exit-code --heads origin "refs/heads/$branch" > /dev/null; then
+            git fetch origin "$branch"
+            test "$(git diff --name-only origin/main...FETCH_HEAD)" = io.github.rb81.downword.yml
+            git show FETCH_HEAD:io.github.rb81.downword.yml | cmp - io.github.rb81.downword.yml
+          else
+            git switch -c "$branch"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add io.github.rb81.downword.yml
+            git commit -m "Update Flatpak source for $RELEASE_TAG"
+            git push origin "$branch"
+          fi
+          if gh pr view "$branch" --json state --jq .state > /dev/null 2>&1; then
+            test "$(gh pr view "$branch" --json state --jq .state)" = OPEN
+            exit 0
+          fi
+          gh pr create --base main --head "$branch" \
+            --title "Update Flatpak source for $RELEASE_TAG" \
+            --body "Update the Flatpak source to the tested $RELEASE_TAG release."
