@@ -479,7 +479,10 @@ bool DocumentTab::breakLine()
     const int kind = cursor.blockFormat().intProperty(PropBlockKind);
     if ((kind == KindParagraph || kind == KindHeading) && !before.trimmed().isEmpty()
         && !before.endsWith(QChar::LineSeparator)) {
-        cursor.insertText(QString(QChar::LineSeparator));
+        QTextCharFormat format = cursor.charFormat();
+        Editing::clearHighlight(format, document());
+        cursor.insertText(QString(QChar::LineSeparator), format);
+        cursor.setCharFormat(format);
         setTextCursor(cursor);
         return true;
     }
@@ -1636,9 +1639,20 @@ void DocumentTab::keyPressEvent(QKeyEvent *event)
     if (event->key() == Qt::Key_Control)
         updatePointer(viewport()->mapFromGlobal(QCursor::pos()), Qt::ControlModifier);
     const int caret = textCursor().position();
+    const int revision = document()->revision();
     handleKeyPress(event);
-    if (textCursor().position() != caret)
+    if (!m_sourceMode && !m_locked && document()->revision() != revision
+        && (event->key() == Qt::Key_Return || event->key() == Qt::Key_Enter)
+        && !(event->modifiers() & Qt::ControlModifier)) {
+        QTextCursor cursor = textCursor();
+        QTextCharFormat format = cursor.charFormat();
+        Editing::clearHighlight(format, document());
+        cursor.setCharFormat(format);
+        setTextCursor(cursor);
+    }
+    if (textCursor().position() != caret) {
         revealCaretLater();
+    }
 }
 
 void DocumentTab::handleKeyPress(QKeyEvent *event)

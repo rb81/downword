@@ -134,14 +134,28 @@ const QString emphasis = QStringLiteral("em:*");
 const QString strike = QStringLiteral("strike");
 const QString code = QStringLiteral("code");
 const QString underline = QStringLiteral("underline");
+const QString highlight = QStringLiteral("highlight");
 } // namespace Token
+
+void clearHighlight(QTextCharFormat &format, const QTextDocument *document)
+{
+    QStringList tokens = format.property(PropInlineTokens).toStringList();
+    if (!tokens.removeAll(Token::highlight))
+        return;
+    format.setProperty(PropInlineTokens, tokens);
+    if (tokens.contains(Token::code))
+        format.setBackground(md::RenderStyle::of(document).codeBackground);
+    else
+        format.clearBackground();
+}
 
 // Recompute the visual char format from the token list, matching the
 // logic in DocumentRenderer.cpp's visualFormat(). Only token-driven
 // properties are modified; base formatting (font size, family) is preserved.
 static void applyVisualFromTokens(QTextCharFormat &fmt, const QStringList &tokens,
                                    const QFont &bodyFont, const QFont &monoFont,
-                                   const QColor &codeBg, const QColor &linkColor)
+                                   const QColor &codeBg, const QColor &linkColor,
+                                   const QColor &highlightBg)
 {
     // Reset only token-driven properties. Preserve font size/family from base.
     const qreal pointSize = fmt.fontPointSize();
@@ -171,6 +185,8 @@ static void applyVisualFromTokens(QTextCharFormat &fmt, const QStringList &token
             fmt.setFontStrikeOut(true);
         } else if (tok == QLatin1String("underline")) {
             fmt.setFontUnderline(true);
+        } else if (tok == QLatin1String("highlight")) {
+            fmt.setBackground(highlightBg);
         } else if (tok == QLatin1String("code")) {
             fmt.setFontFamilies({monoFont.family()});
             fmt.setBackground(codeBg);
@@ -268,7 +284,8 @@ void toggleInline(QTextEdit *editor, const QString &token, const TableCellRect *
     QTextCursor cursor = editor->textCursor();
     QTextDocument *doc = editor->document();
 
-    const QFont bodyFont = md::RenderStyle::of(editor->document()).body;
+    const md::RenderStyle style = md::RenderStyle::of(editor->document());
+    const QFont bodyFont = style.body;
     QFont monoFont = bodyFont;
     monoFont.setFamily(QStringLiteral("monospace"));
     const QColor codeBg(0, 0, 0, 20);
@@ -321,11 +338,11 @@ void toggleInline(QTextEdit *editor, const QString &token, const TableCellRect *
                 else if (!tokens.contains(token))
                     tokens.append(token);
                 fmt.setProperty(PropInlineTokens, tokens);
-                applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor);
+                applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor, style.highlightBackground);
             });
         }
-        edit.endEditBlock();
         fixupTableBoldInRange(doc, table->firstPosition() - 1, table->lastPosition() + 1);
+        edit.endEditBlock();
         return;
     }
 
@@ -350,7 +367,7 @@ void toggleInline(QTextEdit *editor, const QString &token, const TableCellRect *
         else if (!tokens.contains(token))
             tokens.append(token);
         fmt.setProperty(PropInlineTokens, tokens);
-        applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor);
+        applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor, style.highlightBackground);
         cursor.setCharFormat(fmt);
         editor->setTextCursor(cursor);
         cursor.endEditBlock();
@@ -367,15 +384,15 @@ void toggleInline(QTextEdit *editor, const QString &token, const TableCellRect *
         else if (!tokens.contains(token))
             tokens.append(token);
         fmt.setProperty(PropInlineTokens, tokens);
-        applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor);
+        applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor, style.highlightBackground);
     });
 
-    cursor.endEditBlock();
-    editor->setTextCursor(cursor);
     // applyVisualFromTokens resets the weight; re-assert position bold on
     // any table the selection touched (italic in a header cell must not
     // visually unbold it).
     fixupTableBoldInRange(doc, start, end);
+    cursor.endEditBlock();
+    editor->setTextCursor(cursor);
 }
 
 void setHeadingLevel(QTextEdit *editor, int level)
@@ -1457,6 +1474,8 @@ QTextCharFormat rebasedFormat(const QTextCharFormat &frag, const QTextCharFormat
             out.setFontStrikeOut(true);
         } else if (tok == QLatin1String("underline")) {
             out.setFontUnderline(true);
+        } else if (tok == QLatin1String("highlight")) {
+            out.setBackground(frag.background());
         } else if (tok == QLatin1String("code")) {
             out.setFontFamilies({QStringLiteral("monospace")});
             out.setBackground(QColor(0, 0, 0, 20));
@@ -2629,6 +2648,8 @@ void applyCommand(QTextEdit *editor, const QString &command, const TableCellRect
             toggleInline(editor, Token::strike, rect);
         } else if (command == QLatin1String("underline")) {
             toggleInline(editor, Token::underline, rect);
+        } else if (command == QLatin1String("highlight")) {
+            toggleInline(editor, Token::highlight, rect);
         } else if (command == QLatin1String("code")) {
             toggleInline(editor, Token::code, rect);
         }
@@ -2663,6 +2684,8 @@ void applyCommand(QTextEdit *editor, const QString &command, const TableCellRect
         toggleInline(editor, Token::strike);
     } else if (command == QLatin1String("underline")) {
         toggleInline(editor, Token::underline);
+    } else if (command == QLatin1String("highlight")) {
+        toggleInline(editor, Token::highlight);
     } else if (command == QLatin1String("code")) {
         toggleInline(editor, Token::code);
     } else if (command == QLatin1String("link")) {
@@ -2704,7 +2727,8 @@ void insertLink(QTextEdit *editor)
         return;
 
     const QString token = QStringLiteral("link:") + url + QChar(0x1f);
-    const QFont bodyFont = md::RenderStyle::of(editor->document()).body;
+    const md::RenderStyle style = md::RenderStyle::of(editor->document());
+    const QFont bodyFont = style.body;
     QFont monoFont = bodyFont;
     monoFont.setFamily(QStringLiteral("monospace"));
     const QColor codeBg(0, 0, 0, 20);
@@ -2718,7 +2742,7 @@ void insertLink(QTextEdit *editor)
         QStringList tokens = fmt.property(PropInlineTokens).toStringList();
         tokens.append(token);
         fmt.setProperty(PropInlineTokens, tokens);
-        applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor);
+        applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor, style.highlightBackground);
         cursor.insertText(url, fmt);
     } else {
         const int start = cursor.selectionStart();
@@ -2736,7 +2760,7 @@ void insertLink(QTextEdit *editor)
                 tokens.end());
             tokens.append(token);
             fmt.setProperty(PropInlineTokens, tokens);
-            applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor);
+            applyVisualFromTokens(fmt, tokens, bodyFont, monoFont, codeBg, linkColor, style.highlightBackground);
         });
     }
 
@@ -3747,7 +3771,8 @@ bool handleTableHardBreakKey(QTextEdit *editor)
     if (!tableAtCursor(editor, &row, &col))
         return false;
     QTextCursor cursor = editor->textCursor();
-    const QTextCharFormat ambient = cursor.charFormat();
+    QTextCharFormat ambient = cursor.charFormat();
+    clearHighlight(ambient, editor->document());
 
     cursor.beginEditBlock();
     if (cursor.hasSelection())

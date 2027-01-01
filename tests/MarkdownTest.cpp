@@ -61,6 +61,11 @@ private slots:
         row("code span", "Use `code` and ``a ` b`` here.\n");
         row("underline", "<u>under **bold**</u> and **<u>both</u>** done\n");
         row("underline literal", "\\<u>typed</u> tags, a lone <u> and <ins>x</ins>\n");
+        row("highlight", "A ==highlighted **word**== and `==code==`.\n");
+        row("highlight literal", "\\=\\=literal\\=\\= and a = b\n");
+        row("highlight with code", "==a `==` b==\n");
+        row("highlight table", "| Header |\n| --- |\n| ==value== |\n");
+        row("highlight equals boundaries", "\\===word== and ==end\\===\n");
         row("prose untouched", "snake_case and 2 * 3 and a [b] c and 5 < 6\n");
         row("soft break", "line one\nline two\n");
         row("hard break backslash", "line one\\\nline two\n");
@@ -180,6 +185,28 @@ private slots:
         QFile pdf(dir.filePath(QStringLiteral("out.pdf")));
         QVERIFY(pdf.open(QIODevice::ReadOnly));
         QVERIFY(pdf.read(5) == "%PDF-");
+    }
+
+    void highlightParsingAndExport()
+    {
+        const Document doc = parseDocument(QStringLiteral("One ==highlight== end\n"));
+        QCOMPARE(doc.blocks.size(), size_t(1));
+        QCOMPARE(doc.blocks[0].inlines.size(), size_t(3));
+        QCOMPARE(doc.blocks[0].inlines[1].children[0].text, QStringLiteral("highlight"));
+        QVERIFY(Export::word(doc).contains("<w:highlight w:val=\"yellow\"/>"));
+        QCOMPARE(Export::plainText(doc), QStringLiteral("One highlight end"));
+    }
+
+    void highlightUnmatchedDelimitersStayLiteral()
+    {
+        for (const QString &source : {QStringLiteral("unmatched == text\n"),
+                                      QStringLiteral("empty ==== text\n")}) {
+            const Document doc = parseDocument(source);
+            QCOMPARE(Export::plainText(doc), source.trimmed());
+            const QString saved = serializeDocument(doc);
+            QCOMPARE(Export::plainText(parseDocument(saved)), source.trimmed());
+            QCOMPARE(reserialize(saved), saved);
+        }
     }
 };
 

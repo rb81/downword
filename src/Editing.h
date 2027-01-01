@@ -57,16 +57,19 @@ extern const QString emphasis; // "em:*"
 extern const QString strike;   // "strike"
 extern const QString code;     // "code"
 extern const QString underline; // "underline"
+extern const QString highlight; // "highlight"
 } // namespace Token
 
 // Apply a formatting command from the ribbon or keyboard shortcut.
-// Commands: bold, italic, underline, strike, code, link,
+// Commands: bold, italic, underline, strike, highlight, code, link,
 //           heading:0..6, list-bullet, list-numbered, list-task,
 //           quote, codeblock, divider, table, undo, redo.
 // When `rect` spans multiple cells, inline commands apply to every cell of
 // the rect and block commands are refused (macOS over a cell rectangle).
 void applyCommand(QTextEdit *editor, const QString &command,
                   const TableCellRect *rect = nullptr);
+
+void clearHighlight(QTextCharFormat &format, const QTextDocument *document);
 
 // Wraps one user action: when it ends, the blocks it touched are restored to
 // their rendered form (see md::conformRange), within the same undo step. Don't wrap undo or redo.

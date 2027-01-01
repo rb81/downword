@@ -51,6 +51,27 @@ class SurfacesTest : public QObject
     static qreal px(qreal points) { return qRound(points * md::RenderStyle::system().ptToPx); }
 
 private slots:
+    void highlightRestylesWithoutEditing()
+    {
+        auto doc = makeDoc(QStringLiteral("==highlight==\n"));
+        QTextCursor cursor(doc.get());
+        cursor.movePosition(QTextCursor::End);
+        cursor.insertText(QStringLiteral("!"));
+        const QString before = md::serializeDocument(md::documentToModel(doc.get()));
+        const int undoSteps = doc->availableUndoSteps();
+        md::DocumentLayout *layout = md::DocumentLayout::of(doc.get());
+        md::RenderStyle style = layout->style();
+        style.highlightBackground = QColor(3, 42, 211);
+        layout->setStyle(style);
+        doc->size();
+        bool found = false;
+        for (const QTextLayout::FormatRange &range : doc->begin().layout()->formats())
+            found |= range.format.background().color() == style.highlightBackground;
+        QVERIFY(found);
+        QCOMPARE(md::serializeDocument(md::documentToModel(doc.get())), before);
+        QCOMPARE(doc->availableUndoSteps(), undoSteps);
+    }
+
     void quoteBandGeometry()
     {
         auto doc = makeDoc(QStringLiteral("before\n\n> quoted one\n> quoted two\n\nafter\n"));

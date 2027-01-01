@@ -54,6 +54,7 @@ StudioRibbon::StudioRibbon(QWidget *parent) : QWidget(parent)
     m_italic = addButton(QStringLiteral("italic"), tr("Italic"), QStringLiteral("italic"), true);
     m_underline = addButton(QStringLiteral("underline"), tr("Underline"), QStringLiteral("underline"), true);
     m_strike = addButton(QStringLiteral("strike"), tr("Strikethrough"), QStringLiteral("strike"), true);
+    m_highlight = addButton(QStringLiteral("highlight"), tr("Highlight"), QStringLiteral("highlight"), true);
     m_code = addButton(QStringLiteral("code"), tr("Inline Code"), QStringLiteral("code"), true);
     m_link = addButton(QStringLiteral("link"), tr("Link"), QStringLiteral("link"));
     addSeparator();
@@ -223,6 +224,7 @@ void StudioRibbon::refreshState()
     const bool isBold = Editing::hasInlineToken(cursor, Editing::Token::strong);
     const bool isItalic = Editing::hasInlineToken(cursor, Editing::Token::emphasis);
     const bool isStrike = Editing::hasInlineToken(cursor, Editing::Token::strike);
+    const bool isHighlight = Editing::hasInlineToken(cursor, Editing::Token::highlight);
     const bool isCode = Editing::hasInlineToken(cursor, Editing::Token::code);
     const bool isUnderline = Editing::hasInlineToken(cursor, Editing::Token::underline);
 
@@ -230,6 +232,7 @@ void StudioRibbon::refreshState()
     m_bold->setChecked(isBold);
     m_italic->setChecked(isItalic);
     m_strike->setChecked(isStrike);
+    m_highlight->setChecked(isHighlight);
     m_code->setChecked(isCode);
 
     // Sync block-level state and paragraph style label from the current block.
@@ -266,6 +269,7 @@ void StudioRibbon::refreshState()
     updateIcon(m_bold, isBold);
     updateIcon(m_italic, isItalic);
     updateIcon(m_strike, isStrike);
+    updateIcon(m_highlight, isHighlight);
     updateIcon(m_code, isCode);
     updateIcon(m_underline, isUnderline);
     updateIcon(m_bulletList, isBullet);
@@ -293,7 +297,7 @@ void StudioRibbon::refreshState()
 void StudioRibbon::setFormattingEnabled(bool enabled)
 {
     m_formattingEnabled = enabled;
-    for (QToolButton *b : {m_bold, m_italic, m_underline, m_strike, m_code, m_link,
+    for (QToolButton *b : {m_bold, m_italic, m_underline, m_strike, m_highlight, m_code, m_link,
                            m_bulletList, m_numberedList, m_taskList, m_quote,
                            m_codeBlock, m_image, m_table, m_divider, m_contents, m_lineBreak,
                            m_indent, m_outdent})
@@ -307,7 +311,7 @@ void StudioRibbon::refreshTheme()
     const Studio::Palette p = Studio::currentPalette();
     setStyleSheet(QStringLiteral("StudioRibbon { background-color: %1; border-bottom: 1px solid %2; }")
                       .arg(p.chrome.name(), p.line.name()));
-    for (QToolButton *b : {m_bold, m_italic, m_underline, m_strike, m_code, m_link,
+    for (QToolButton *b : {m_bold, m_italic, m_underline, m_strike, m_highlight, m_code, m_link,
                            m_bulletList, m_numberedList, m_taskList, m_quote,
                            m_codeBlock, m_image, m_table, m_divider, m_contents, m_lineBreak,
                            m_indent, m_outdent, m_undo, m_redo, m_overflow}) {

@@ -43,6 +43,7 @@ void insertInlines(QTextCursor &cursor, const md::Inlines &inlines, const QTextC
         case md::Inline::Emphasis: inner.setFontItalic(true); break;
         case md::Inline::Strong: inner.setFontWeight(QFont::DemiBold); break;
         case md::Inline::Strike: inner.setFontStrikeOut(true); break;
+        case md::Inline::Highlight: inner.setBackground(currentPalette().highlight); break;
         case md::Inline::Underline:
         case md::Inline::Link: inner.setFontUnderline(true); break;
         }

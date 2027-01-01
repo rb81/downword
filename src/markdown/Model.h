@@ -11,14 +11,14 @@ namespace md {
 
 struct Inline
 {
-    enum Kind { Text, Code, Emphasis, Strong, Strike, Underline, Link, Image, SoftBreak, HardBreak };
+    enum Kind { Text, Code, Emphasis, Strong, Strike, Underline, Highlight, Link, Image, SoftBreak, HardBreak };
 
     Kind kind = Text;
     QString text;  // Text / Code content, Image alt text
     QString url;   // Link / Image destination
     QString title; // Link / Image title
     bool autolink = false; // Link written as <url>
-    std::vector<Inline> children; // Emphasis / Strong / Strike / Underline / Link content
+    std::vector<Inline> children; // inline formatting and link content
 
     static Inline plain(const QString &s)
     {

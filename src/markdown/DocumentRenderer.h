@@ -53,6 +53,7 @@ struct RenderStyle
 
     QColor link = QColor(0x2a, 0x6f, 0xdb);
     QColor codeBackground = QColor(0, 0, 0, 20);  // inline code span tint
+    QColor highlightBackground = QColor(0xF0, 0xAA, 0x78);
     QColor quoteBackground = QColor(0, 0, 0, 10); // quote band fill
     QColor quoteBar = QColor(0x99, 0x99, 0x99);   // quote accent bar
     QColor codeSurface = QColor(0, 0, 0, 20);     // code block surface fill

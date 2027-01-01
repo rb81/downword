@@ -13,6 +13,7 @@ struct Ctx
     bool inLink = false;
     bool inTable = false;
     bool oneLine = false;
+    bool escapeFinalEquals = false;
 };
 
 bool isAsciiPunct(QChar c)
@@ -47,6 +48,11 @@ QString escapeText(const QString &t, const Ctx &ctx)
             break;
         case '~':
             out += (prev == QLatin1Char('~') || next == QLatin1Char('~')) ? QStringLiteral("\\~") : QStringLiteral("~");
+            break;
+        case '=':
+            out += (prev == QLatin1Char('=') || next == QLatin1Char('=')
+                    || (ctx.escapeFinalEquals && i + 1 == t.size()))
+                ? QStringLiteral("\\=") : QStringLiteral("=");
             break;
         case '[': {
             const int close = t.indexOf(QLatin1Char(']'), i);
@@ -152,6 +158,12 @@ QString inlineToString(const Inline &in, const Ctx &ctx)
         return inner.isEmpty() ? inner
                                : QStringLiteral("<u>") + inner + QStringLiteral("</u>");
     }
+    case Inline::Highlight: {
+        Ctx innerCtx = ctx;
+        innerCtx.escapeFinalEquals = true;
+        const QString inner = inlinesToString(in.children, innerCtx);
+        return inner.isEmpty() ? inner : QStringLiteral("==") + inner + QStringLiteral("==");
+    }
     case Inline::Link: {
         if (in.autolink)
             return QLatin1Char('<') + plainText(in.children) + QLatin1Char('>');
@@ -180,8 +192,12 @@ QString inlineToString(const Inline &in, const Ctx &ctx)
 QString inlinesToString(const Inlines &inlines, Ctx ctx)
 {
     QString out;
-    for (const Inline &in : inlines)
-        out += inlineToString(in, ctx);
+    for (size_t i = 0; i < inlines.size(); ++i) {
+        Ctx current = ctx;
+        current.escapeFinalEquals = (ctx.escapeFinalEquals && i + 1 == inlines.size())
+            || (i + 1 < inlines.size() && inlines[i + 1].kind == Inline::Highlight);
+        out += inlineToString(inlines[i], current);
+    }
     return out;
 }
 

@@ -174,6 +174,74 @@ private slots:
         QVERIFY2(md.contains(QStringLiteral("~~hello~~")), qPrintable(md));
     }
 
+    void highlightToggleKeepsHeading()
+    {
+        auto editor = makeEditor(QStringLiteral("# Heading text\n"));
+        selectRange(editor.get(), 0, 7);
+        Editing::applyCommand(editor.get(), QStringLiteral("highlight"));
+        QCOMPARE(toMarkdown(editor.get()), QStringLiteral("# ==Heading== text\n"));
+        QVERIFY(editor->textCursor().charFormat().background().color().alpha() > 0);
+        Editing::applyCommand(editor.get(), QStringLiteral("highlight"));
+        QCOMPARE(toMarkdown(editor.get()), QStringLiteral("# Heading text\n"));
+    }
+
+    void highlightEndsAtLineBreak_data()
+    {
+        QTest::addColumn<Qt::KeyboardModifiers>("modifiers");
+        QTest::addColumn<bool>("selection");
+        QTest::newRow("paragraph") << Qt::KeyboardModifiers(Qt::NoModifier) << false;
+        QTest::newRow("line-break") << Qt::KeyboardModifiers(Qt::ShiftModifier) << false;
+        QTest::newRow("paragraph-replacement") << Qt::KeyboardModifiers(Qt::NoModifier) << true;
+        QTest::newRow("line-break-replacement") << Qt::KeyboardModifiers(Qt::ShiftModifier) << true;
+    }
+
+    void highlightEndsAtLineBreak()
+    {
+        QFETCH(Qt::KeyboardModifiers, modifiers);
+        QFETCH(bool, selection);
+        DocumentTab tab;
+        tab.replaceMarkdown(QStringLiteral("Body ==word==\n"));
+        QTextCursor cursor = tab.textCursor();
+        cursor.movePosition(QTextCursor::End);
+        if (selection)
+            cursor.movePosition(QTextCursor::PreviousCharacter, QTextCursor::KeepAnchor);
+        tab.setTextCursor(cursor);
+        QTest::keyClick(&tab, Qt::Key_Return, modifiers);
+        QTest::keyClicks(&tab, "Next");
+        cursor = tab.textCursor();
+        cursor.movePosition(QTextCursor::PreviousCharacter, QTextCursor::KeepAnchor, 4);
+        QVERIFY(!Editing::hasInlineToken(cursor, QStringLiteral("highlight")));
+        QVERIFY(tab.markdown().contains(selection ? QStringLiteral("==wor==")
+                                                 : QStringLiteral("==word==")));
+    }
+
+    void highlightBreakRetainsOtherFormatting()
+    {
+        DocumentTab tab;
+        tab.replaceMarkdown(QStringLiteral("**==word==**\n"));
+        QTextCursor cursor = tab.textCursor();
+        cursor.movePosition(QTextCursor::End);
+        tab.setTextCursor(cursor);
+        QTest::keyClick(&tab, Qt::Key_Return, Qt::ShiftModifier);
+        QTest::keyClicks(&tab, "next");
+        cursor = tab.textCursor();
+        cursor.movePosition(QTextCursor::PreviousCharacter, QTextCursor::KeepAnchor, 4);
+        QVERIFY(Editing::hasInlineToken(cursor, Editing::Token::strong));
+        QVERIFY(!Editing::hasInlineToken(cursor, Editing::Token::highlight));
+    }
+
+    void highlightToggleUndoRedo()
+    {
+        auto editor = makeEditor(QStringLiteral("one two\n"));
+        selectRange(editor.get(), 0, 3);
+        Editing::applyCommand(editor.get(), QStringLiteral("highlight"));
+        QCOMPARE(toMarkdown(editor.get()), QStringLiteral("==one== two\n"));
+        editor->undo();
+        QCOMPARE(toMarkdown(editor.get()), QStringLiteral("one two\n"));
+        editor->redo();
+        QCOMPARE(toMarkdown(editor.get()), QStringLiteral("==one== two\n"));
+    }
+
     void codeRoundTrip()
     {
         auto editor = makeEditor(QStringLiteral("hello world\n"));

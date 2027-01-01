@@ -82,7 +82,8 @@ void DocumentLayout::setStyle(const RenderStyle &style)
     const bool sameText = m_style.body == style.body && m_style.heading == style.heading
         && m_style.mono == style.mono && m_style.ptToPx == style.ptToPx
         && m_style.rightToLeft == style.rightToLeft && m_style.link == style.link
-        && m_style.codeBackground == style.codeBackground;
+        && m_style.codeBackground == style.codeBackground
+        && m_style.highlightBackground == style.highlightBackground;
     m_style = style;
     if (!sameText) {
         m_styleChanged = m_restyled = true;

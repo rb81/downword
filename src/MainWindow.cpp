@@ -594,6 +594,9 @@ void MainWindow::buildMenus()
         applyFormatCommand(QStringLiteral("strike"));
     });
     strikeAction->setShortcut(QKeySequence(QStringLiteral("Ctrl+Shift+S")));
+    format->addAction(tr("&Highlight"), this, [this] {
+        applyFormatCommand(QStringLiteral("highlight"));
+    });
     format->addSeparator();
     auto *codeAction = format->addAction(tr("Inline &Code"), this, [this] {
         applyFormatCommand(QStringLiteral("code"));

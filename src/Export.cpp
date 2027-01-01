@@ -137,6 +137,7 @@ struct RunStyle
     bool italic = false;
     bool underline = false;
     bool strike = false;
+    bool highlight = false;
     bool code = false;
     bool link = false;
 };
@@ -191,6 +192,8 @@ QString Docx::run(const QString &text, const RunStyle &style)
         properties += QStringLiteral("<w:i/>");
     if (style.strike)
         properties += QStringLiteral("<w:strike/>");
+    if (style.highlight)
+        properties += QStringLiteral("<w:highlight w:val=\"yellow\"/>");
     if (style.link)
         properties += QStringLiteral("<w:color w:val=\"2A6FDB\"/>");
     if (style.underline || style.link)
@@ -235,6 +238,10 @@ QString Docx::runs(const md::Inlines &inlines, RunStyle style)
             break;
         case md::Inline::Underline:
             inner.underline = true;
+            out += runs(in.children, inner);
+            break;
+        case md::Inline::Highlight:
+            inner.highlight = true;
             out += runs(in.children, inner);
             break;
         case md::Inline::Link:

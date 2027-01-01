@@ -57,6 +57,7 @@ RenderStyle RenderStyle::system(const DocumentPreferences &preferences)
     const Studio::Palette p = Studio::currentPalette();
     s.link = p.link;
     s.codeBackground = p.fill;
+    s.highlightBackground = p.highlight;
     s.quoteBackground = p.quote;
     s.quoteBar = p.decorationBorder;
     s.codeSurface = p.codeBlock;
@@ -113,6 +114,7 @@ RenderStyle RenderStyle::forPrint(const DocumentPreferences &preferences)
     const Studio::Palette p = Studio::paletteFor(Studio::currentTheme(), Studio::Appearance::Light);
     s.link = p.link;
     s.codeBackground = p.fill;
+    s.highlightBackground = p.highlight;
     s.quoteBackground = p.quote;
     s.quoteBar = p.decorationBorder;
     s.codeSurface = p.codeBlock;
@@ -186,6 +188,9 @@ void flattenInlines(const Inlines &inlines, const QStringList &path, std::vector
             break;
         case Inline::Underline:
             flattenInlines(in.children, path + QStringList{QStringLiteral("underline")}, out);
+            break;
+        case Inline::Highlight:
+            flattenInlines(in.children, path + QStringList{QStringLiteral("highlight")}, out);
             break;
         case Inline::Link: {
             const QString tok = in.autolink ? QStringLiteral("auto:") + in.url
@@ -309,6 +314,8 @@ Inlines buildInlines(const std::vector<Run> &runs, size_t begin, size_t end, int
             in.kind = Inline::Strike;
         } else if (tok == QLatin1String("underline")) {
             in.kind = Inline::Underline;
+        } else if (tok == QLatin1String("highlight")) {
+            in.kind = Inline::Highlight;
         } else if (tok.startsWith(QLatin1String("auto:"))) {
             in.kind = Inline::Link;
             in.autolink = true;
@@ -337,6 +344,8 @@ QTextCharFormat visualFormat(const QStringList &tokens, const QTextCharFormat &b
             f.setFontStrikeOut(true);
         } else if (tok == QLatin1String("underline")) {
             f.setFontUnderline(true);
+        } else if (tok == QLatin1String("highlight")) {
+            f.setBackground(style.highlightBackground);
         } else if (tok == QLatin1String("code")) {
             f.setFont(style.mono);
             f.setFontPointSize(base.fontPointSize() > 0 ? base.fontPointSize() * 0.92 : style.mono.pointSizeF());

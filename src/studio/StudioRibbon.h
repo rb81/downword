@@ -64,6 +64,7 @@ private:
     QToolButton *m_italic;
     QToolButton *m_underline;
     QToolButton *m_strike;
+    QToolButton *m_highlight;
     QToolButton *m_code;
     QToolButton *m_link;
 

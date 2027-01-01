@@ -138,6 +138,45 @@ class TableEditingTest : public QObject
     }
 
 private slots:
+    void highlightInCellAndHardBreak()
+    {
+        auto tab = makeTab(QStringLiteral("| A | B |\n| --- | --- |\n| one | two |\n"));
+        QVERIFY(cursorInCell(tab.get(), QStringLiteral("one")));
+        QTextCursor cursor = tab->textCursor();
+        cursor.movePosition(QTextCursor::EndOfBlock, QTextCursor::KeepAnchor);
+        tab->setTextCursor(cursor);
+        Editing::applyCommand(tab.get(), QStringLiteral("highlight"));
+        QCOMPARE(markdownOf(tab.get()),
+                 QStringLiteral("| A | B |\n| --- | --- |\n| ==one== | two |\n"));
+        cursor = tab->textCursor();
+        cursor.clearSelection();
+        tab->setTextCursor(cursor);
+        pressKey(tab.get(), Qt::Key_Return, Qt::ShiftModifier);
+        pressKey(tab.get(), Qt::Key_X);
+        QCOMPARE(markdownOf(tab.get()),
+                 QStringLiteral("| A | B |\n| --- | --- |\n| ==one==<br>x | two |\n"));
+        QVERIFY(roundTripStable(tab.get()));
+    }
+
+    void highlightCellRectangle()
+    {
+        auto editor = makeEditor(QStringLiteral("| A | B |\n| --- | --- |\n| one | two |\n"));
+        QVERIFY(cursorInCell(editor.get(), QStringLiteral("one")));
+        QTextTable *table = caretTable(editor.get());
+        QVERIFY(table);
+        Editing::TableCellRect rect;
+        rect.table = table;
+        rect.anchorRow = rect.headRow = 1;
+        rect.anchorCol = 0;
+        rect.headCol = 1;
+        Editing::applyCommand(editor.get(), QStringLiteral("highlight"), &rect);
+        QCOMPARE(markdownOf(editor.get()),
+                 QStringLiteral("| A | B |\n| --- | --- |\n| ==one== | ==two== |\n"));
+        editor->undo();
+        QCOMPARE(markdownOf(editor.get()),
+                 QStringLiteral("| A | B |\n| --- | --- |\n| one | two |\n"));
+    }
+
     void leavingListThatEndsWithTable()
     {
         const QString list = QStringLiteral("- one\n\n  | a | b |\n  | --- | --- |\n  | c | d |\n");

@@ -123,6 +123,33 @@ private slots:
         QTRY_VERIFY(!more->isVisible());
     }
 
+    void highlightButtonTracksSelection()
+    {
+        MainWindow w;
+        auto *tab = tabAt(w, 0);
+        QVERIFY(tab);
+        tab->replaceMarkdown(QStringLiteral("# Heading text\n"));
+        QTextCursor cursor = tab->textCursor();
+        cursor.setPosition(0);
+        cursor.setPosition(7, QTextCursor::KeepAnchor);
+        tab->setTextCursor(cursor);
+        auto *ribbon = w.findChild<StudioRibbon *>();
+        QVERIFY(ribbon);
+        QToolButton *highlight = nullptr;
+        for (auto *button : ribbon->findChildren<QToolButton *>())
+            if (button->accessibleName() == QStringLiteral("Highlight"))
+                highlight = button;
+        QVERIFY(highlight);
+        highlight->click();
+        ribbon->refreshState();
+        QVERIFY(highlight->isChecked());
+        QCOMPARE(tab->markdown(), QStringLiteral("# ==Heading== text\n"));
+        highlight->click();
+        ribbon->refreshState();
+        QVERIFY(!highlight->isChecked());
+        QCOMPARE(tab->markdown(), QStringLiteral("# Heading text\n"));
+    }
+
     void ribbonDoesNotForceWideMainWindow()
     {
         MainWindow w;

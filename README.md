@@ -16,7 +16,8 @@ of a word processor while the file on disk stays plain Markdown.
 - Headings, emphasis, code, links, images, lists and tasks, quotes,
   tables, dividers, front matter and HTML blocks
 - Inline formatting via ribbon or shortcuts: bold, italic, underline
-  (saved as `<u>…</u>`), strikethrough, inline code, links, and heading
+  (saved as `<u>…</u>`), strikethrough, highlight (saved as `==…==`),
+  inline code, links, and heading
   levels 1-6 — all round-trip to Markdown
 - One spacing rule: the visible gap between any two blocks is the same
   whatever they are, headings get a little more room above, items of a compact

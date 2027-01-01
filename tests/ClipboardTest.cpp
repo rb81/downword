@@ -70,6 +70,17 @@ class ClipboardTest : public QObject
     }
 
 private slots:
+    void highlightCopyPaste()
+    {
+        auto source = makeEditor(QStringLiteral("==marked==\n"));
+        selectAll(source.get());
+        QVERIFY(Editing::handleCopyKey(source.get()));
+        QCOMPARE(clipboardMarkdown(), QStringLiteral("==marked==\n"));
+        auto target = makeEditor(QString());
+        QVERIFY(Editing::handlePasteKey(target.get()));
+        QCOMPARE(toMarkdown(target.get()), QStringLiteral("==marked==\n"));
+    }
+
     void init()
     {
         QGuiApplication::clipboard()->clear();

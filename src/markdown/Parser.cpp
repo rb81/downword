@@ -354,6 +354,30 @@ Inlines parseInlines(const QString &s)
                     ++i;
                 }
             }
+        } else if (c == QLatin1Char('=') && i + 1 < s.size() && s[i + 1] == QLatin1Char('=')) {
+            int close = i + 2;
+            while (close + 1 < s.size()) {
+                if (s[close] == QLatin1Char('\\')) {
+                    close += 2;
+                } else if (s[close] == QLatin1Char('`')) {
+                    const int end = codeSpanEnd(s, close);
+                    close = end > 0 ? end : close + runLength(s, close, s[close]);
+                } else if (s[close] == QLatin1Char('=') && s[close + 1] == QLatin1Char('=')) {
+                    break;
+                } else {
+                    ++close;
+                }
+            }
+            if (close > i + 2 && close + 1 < s.size()) {
+                Inline in;
+                in.kind = Inline::Highlight;
+                in.children = parseInlines(s.mid(i + 2, close - i - 2));
+                push(in);
+                i = close + 2;
+            } else {
+                buf += QStringLiteral("==");
+                i += 2;
+            }
         } else if (c == QLatin1Char('*') || c == QLatin1Char('_') || c == QLatin1Char('~')) {
             const Run r = analyseRun(s, i, c);
             bool done = false;

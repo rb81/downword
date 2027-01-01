@@ -20,6 +20,7 @@
         <file alias="italic.svg">icons/italic.svg</file>
         <file alias="underline.svg">icons/underline.svg</file>
         <file alias="strike.svg">icons/strike.svg</file>
+        <file alias="highlight.svg">icons/highlight.svg</file>
         <file alias="code.svg">icons/code.svg</file>
         <file alias="link.svg">icons/link.svg</file>
         <file alias="list-bullet.svg">icons/list-bullet.svg</file>
