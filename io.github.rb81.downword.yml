@@ -58,5 +58,5 @@ modules:
     sources:
       - type: git
         url: https://github.com/rb81/downword
-        tag: v0.1.0
-        commit: 1e4268b4dca0cbb1f9f63abdc2c4c61ae0e7b2ab
+        tag: v0.1.1
+        commit: 851cb2e727b1a7164d98504414c4e2e1d23b0dc9
