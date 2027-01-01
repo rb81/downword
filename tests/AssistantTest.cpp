@@ -17,6 +17,7 @@
 #include <QJsonObject>
 #include <QLineEdit>
 #include <QPushButton>
+#include <QScopeGuard>
 #include <QSettings>
 #include <QSignalSpy>
 #include <QTcpServer>
@@ -51,7 +52,6 @@ public:
         // delayed, like the real portal (answer on the handle after the call).
         const int fd = message.arguments().at(0).value<QDBusUnixFileDescriptor>().fileDescriptor();
         ::write(fd, master.constData(), master.size());
-        ::close(fd);
         QTimer::singleShot(20, [connection, handle] {
             QDBusMessage signal = QDBusMessage::createSignal(
                 handle, QStringLiteral("org.freedesktop.portal.Request"), QStringLiteral("Response"));
@@ -403,13 +403,21 @@ private slots:
         std::atomic<bool> connected{false};
         portal.moveToThread(&thread);
         thread.start();
+        const auto cleanup = qScopeGuard([&] {
+            QDBusConnection::disconnectFromPeer(QStringLiteral("portal-test"));
+            QMetaObject::invokeMethod(&portal, [&] {
+                delete server;
+                portal.moveToThread(QCoreApplication::instance()->thread());
+            }, Qt::BlockingQueuedConnection);
+            thread.quit();
+            thread.wait();
+        });
         QMetaObject::invokeMethod(&portal, [&] {
             server = new QDBusServer(&portal);
             connect(server, &QDBusServer::newConnection, &portal,
                     [&](QDBusConnection connection) {
-                        connection.registerVirtualObject(QStringLiteral("/"), &portal,
-                                                         QDBusConnection::SubPath);
-                        connected = true;
+                        connected = connection.registerVirtualObject(QStringLiteral("/"), &portal,
+                                                                      QDBusConnection::SubPath);
                     });
         }, Qt::BlockingQueuedConnection);
 
@@ -418,6 +426,7 @@ private slots:
                 server->address(), QStringLiteral("portal-test"));
             QVERIFY(bus.isConnected());
             QTRY_VERIFY(connected.load());
+            QTRY_VERIFY(bus.connectionCapabilities().testFlag(QDBusConnection::UnixFileDescriptorPassing));
 
             ai::PortalSecretStore store(bus);
             QVERIFY(store.apiKey(QStringLiteral("acct")).isEmpty());
@@ -441,12 +450,6 @@ private slots:
             ai::PortalSecretStore third(bus);
             QVERIFY(third.apiKey(QStringLiteral("acct")).isEmpty());
         }
-
-        QDBusConnection::disconnectFromPeer(QStringLiteral("portal-test"));
-        QMetaObject::invokeMethod(&portal, [&] { delete server; },
-                                  Qt::BlockingQueuedConnection);
-        thread.quit();
-        thread.wait();
     }
 
     void configurationJsonRoundTrip()
