@@ -461,17 +461,21 @@ void MainWindow::exportDocument(Export::Format format)
     DocumentTab *tab = currentTab();
     if (!tab)
         return;
+    if (tab->filePath().isEmpty()) {
+        const auto choice = QMessageBox::question(
+            this, tr("Save before exporting?"),
+            tr("Save this document before exporting it."),
+            QMessageBox::Save | QMessageBox::Cancel, QMessageBox::Save);
+        if (choice != QMessageBox::Save || !saveTab(tab))
+            return;
+    }
     const QFileInfo source(tab->filePath());
     const QString extension = Export::suffix(format);
-    const QString folder = tab->filePath().isEmpty()
-        ? QStandardPaths::writableLocation(QStandardPaths::DocumentsLocation)
-        : source.absolutePath();
-    const QString name = tab->filePath().isEmpty() ? tr("Untitled") : source.completeBaseName();
 
-    QFileDialog dialog(this, tr("Export"), folder, QStringLiteral("*.") + extension);
+    QFileDialog dialog(this, tr("Export"), source.absolutePath(), QStringLiteral("*.") + extension);
     dialog.setAcceptMode(QFileDialog::AcceptSave);
     dialog.setDefaultSuffix(extension);
-    dialog.selectFile(name + QLatin1Char('.') + extension);
+    dialog.selectFile(source.completeBaseName() + QLatin1Char('.') + extension);
     Studio::showHiddenFilesIfWanted(dialog);
     if (dialog.exec() != QDialog::Accepted || dialog.selectedFiles().isEmpty())
         return;

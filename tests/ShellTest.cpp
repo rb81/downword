@@ -10,12 +10,16 @@
 #include <QAbstractButton>
 
 #include <QFile>
+#include <QFileDialog>
 #include <QListWidget>
 #include <QMenu>
+#include <QMessageBox>
+#include <QPushButton>
 #include <QSignalSpy>
 #include <QStackedWidget>
 #include <QTabBar>
 #include <QTemporaryDir>
+#include <QTimer>
 #include "markdown/DocumentLayout.h"
 
 #include <QTest>
@@ -240,6 +244,202 @@ private slots:
         QFile f(path);
         QVERIFY(f.open(QIODevice::ReadOnly));
         QVERIFY(f.readAll().contains("two"));
+    }
+
+    void exportFromHeader_data()
+    {
+        QTest::addColumn<QString>("format");
+        QTest::addColumn<QString>("extension");
+        QTest::addColumn<QByteArray>("signature");
+        QTest::newRow("word") << QStringLiteral("Word") << QStringLiteral("docx") << QByteArray("PK");
+        QTest::newRow("text") << QStringLiteral("Plain Text") << QStringLiteral("txt") << QByteArray("Unsaved content");
+        QTest::newRow("pdf") << QStringLiteral("PDF") << QStringLiteral("pdf") << QByteArray("%PDF-");
+    }
+
+    void exportFromHeader()
+    {
+        QFETCH(QString, format);
+        QFETCH(QString, extension);
+        QFETCH(QByteArray, signature);
+
+        QTemporaryDir dir;
+        QVERIFY(dir.isValid());
+        const QString path = dir.filePath(QStringLiteral("source.md"));
+        write(path, "Original content\n");
+
+        MainWindow w;
+        w.show();
+        QVERIFY(QTest::qWaitForWindowExposed(&w));
+        w.openPath(path);
+        DocumentTab *tab = tabAt(w, tabBar(w)->currentIndex());
+        QVERIFY(tab);
+        tab->replaceMarkdown(QStringLiteral("Unsaved content\n"));
+        QVERIFY(tab->isDirty());
+
+        QToolButton *button = nullptr;
+        for (auto *candidate : w.findChildren<QToolButton *>()) {
+            if (candidate->accessibleName() == QStringLiteral("Export")) {
+                button = candidate;
+                break;
+            }
+        }
+        QVERIFY(button);
+        QTest::mouseClick(button, Qt::LeftButton);
+        auto *menu = qobject_cast<QMenu *>(QApplication::activePopupWidget());
+        QVERIFY(menu);
+        QAction *chosen = nullptr;
+        for (QAction *action : menu->actions()) {
+            if (action->text().contains(format)) {
+                chosen = action;
+                break;
+            }
+        }
+        QVERIFY(chosen);
+        const QString output = dir.filePath(QStringLiteral("output.") + extension);
+        bool dialogShown = false;
+        QTimer::singleShot(0, &w, [&] {
+            auto *dialog = w.findChild<QFileDialog *>();
+            if (!dialog)
+                return;
+            dialogShown = true;
+            dialog->selectFile(output);
+            static_cast<QDialog *>(dialog)->accept();
+        });
+        QTest::mouseClick(menu, Qt::LeftButton, Qt::NoModifier, menu->actionGeometry(chosen).center());
+        QVERIFY(dialogShown);
+        QFile result(output);
+        QVERIFY(result.open(QIODevice::ReadOnly));
+        QVERIFY(result.readAll().startsWith(signature));
+    }
+
+    void exportUntitled_data()
+    {
+        exportFromHeader_data();
+    }
+
+    void exportUntitled()
+    {
+        QFETCH(QString, format);
+        QFETCH(QString, extension);
+        QFETCH(QByteArray, signature);
+
+        QTemporaryDir dir;
+        QVERIFY(dir.isValid());
+        MainWindow w;
+        w.show();
+        QVERIFY(QTest::qWaitForWindowExposed(&w));
+        DocumentTab *tab = tabAt(w, 0);
+        QVERIFY(tab);
+        tab->replaceMarkdown(QStringLiteral("Unsaved content\n"));
+        QVERIFY(tab->filePath().isEmpty());
+
+        QMenu *menu = nullptr;
+        for (auto *candidate : w.findChildren<QMenu *>()) {
+            if (candidate->title() == QStringLiteral("&Export")) {
+                menu = candidate;
+                break;
+            }
+        }
+        QVERIFY(menu);
+        QAction *chosen = nullptr;
+        for (QAction *action : menu->actions()) {
+            if (action->text().contains(format)) {
+                chosen = action;
+                break;
+            }
+        }
+        QVERIFY(chosen);
+        const QString source = dir.filePath(QStringLiteral("source.md"));
+        const QString output = dir.filePath(QStringLiteral("output.") + extension);
+        bool prompted = false;
+        bool saved = false;
+        bool exportDialogShown = false;
+        QTimer::singleShot(0, &w, [&] {
+            auto *box = qobject_cast<QMessageBox *>(QApplication::activeModalWidget());
+            if (!box) {
+                if (auto *dialog = qobject_cast<QFileDialog *>(QApplication::activeModalWidget()))
+                    dialog->reject();
+                return;
+            }
+            prompted = true;
+            QTimer::singleShot(0, &w, [&] {
+                auto *dialog = qobject_cast<QFileDialog *>(QApplication::activeModalWidget());
+                if (!dialog)
+                    return;
+                saved = true;
+                QTimer::singleShot(0, &w, [&] {
+                    auto *exportDialog = qobject_cast<QFileDialog *>(QApplication::activeModalWidget());
+                    if (!exportDialog)
+                        return;
+                    exportDialogShown = true;
+                    exportDialog->selectFile(output);
+                    static_cast<QDialog *>(exportDialog)->accept();
+                });
+                dialog->selectFile(source);
+                static_cast<QDialog *>(dialog)->accept();
+            });
+            box->button(QMessageBox::Save)->click();
+        });
+        chosen->trigger();
+        QVERIFY(prompted);
+        QVERIFY(saved);
+        QVERIFY(exportDialogShown);
+        QCOMPARE(tab->filePath(), source);
+        QVERIFY(QFile::exists(source));
+        QFile result(output);
+        QVERIFY(result.open(QIODevice::ReadOnly));
+        QVERIFY(result.readAll().startsWith(signature));
+    }
+
+    void cancelUntitledExport_data()
+    {
+        QTest::addColumn<bool>("cancelSaveDialog");
+        QTest::newRow("prompt") << false;
+        QTest::newRow("save-dialog") << true;
+    }
+
+    void cancelUntitledExport()
+    {
+        QFETCH(bool, cancelSaveDialog);
+        MainWindow w;
+        w.show();
+        QVERIFY(QTest::qWaitForWindowExposed(&w));
+        DocumentTab *tab = tabAt(w, 0);
+        QVERIFY(tab);
+        tab->replaceMarkdown(QStringLiteral("Unsaved content\n"));
+        QMenu *menu = nullptr;
+        for (auto *candidate : w.findChildren<QMenu *>())
+            if (candidate->title() == QStringLiteral("&Export"))
+                menu = candidate;
+        QVERIFY(menu);
+        bool prompted = false;
+        bool saveDialogShown = false;
+        QTimer::singleShot(0, &w, [&] {
+            auto *box = qobject_cast<QMessageBox *>(QApplication::activeModalWidget());
+            if (!box) {
+                if (auto *dialog = qobject_cast<QFileDialog *>(QApplication::activeModalWidget()))
+                    dialog->reject();
+                return;
+            }
+            prompted = true;
+            if (!cancelSaveDialog) {
+                box->button(QMessageBox::Cancel)->click();
+                return;
+            }
+            QTimer::singleShot(0, &w, [&] {
+                auto *dialog = qobject_cast<QFileDialog *>(QApplication::activeModalWidget());
+                if (!dialog)
+                    return;
+                saveDialogShown = true;
+                dialog->reject();
+            });
+            box->button(QMessageBox::Save)->click();
+        });
+        menu->actions().first()->trigger();
+        QVERIFY(prompted);
+        QCOMPARE(saveDialogShown, cancelSaveDialog);
+        QVERIFY(tab->filePath().isEmpty());
+        QVERIFY(tab->isDirty());
     }
 
     void railTogglesPane()

@@ -22,7 +22,8 @@ of a word processor while the file on disk stays plain Markdown.
   whatever they are, headings get a little more room above, items of a compact
   list sit closer together, and every page starts and ends on its margin
 - Zoom (50–300%, or fit width) and Focus mode
-- Export to Word, plain text or PDF, and printing (Ctrl+P)
+- Export to Word, plain text or PDF, and printing (Ctrl+P). Documents that
+  have never been saved are saved before export
 - Ctrl+Enter leaves a code block, list, quote, or the last table cell;
   Shift+Enter breaks a line within a paragraph, heading, or cell
 - Click the header title to rename the file, the folder name to browse it in
