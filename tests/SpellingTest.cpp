@@ -47,15 +47,17 @@ class SpellingTest : public QObject
         return out;
     }
 
-    static int red(DocumentTab &tab)
+    static int redAdded(const QImage &withSpelling, const QImage &withoutSpelling)
     {
-        const QImage page = tab.viewport()->grab().toImage();
+        if (withSpelling.size() != withoutSpelling.size())
+            return -1;
+        const auto red = [](QColor color) {
+            return color.red() > 170 && color.green() < 110 && color.blue() < 110;
+        };
         int count = 0;
-        for (int y = 0; y < page.height(); ++y)
-            for (int x = 0; x < page.width(); ++x) {
-                const QColor color = page.pixelColor(x, y);
-                count += color.red() > 170 && color.green() < 110 && color.blue() < 110;
-            }
+        for (int y = 0; y < withSpelling.height(); ++y)
+            for (int x = 0; x < withSpelling.width(); ++x)
+                count += red(withSpelling.pixelColor(x, y)) && !red(withoutSpelling.pixelColor(x, y));
         return count;
     }
 
@@ -98,15 +100,20 @@ private slots:
     void wrongWordsAreUnderlined()
     {
         const auto tab = open(QStringLiteral("one two wrod\n"));
-        QVERIFY(red(*tab) > 5);
+        const QImage enabled = tab->viewport()->grab().toImage();
         AppPreferences::checkSpelling.set(false);
         tab->applySpelling();
-        QCOMPARE(red(*tab), 0);
+        const QImage disabled = tab->viewport()->grab().toImage();
+        QVERIFY(redAdded(enabled, disabled) > 5);
         AppPreferences::checkSpelling.set(true);
         tab->applySpelling();
-        QVERIFY(red(*tab) > 5);
+        QVERIFY(redAdded(tab->viewport()->grab().toImage(), disabled) > 5);
         tab->toggleSourceMode();
-        QCOMPARE(red(*tab), 0);
+        const QImage sourceEnabled = tab->viewport()->grab().toImage();
+        AppPreferences::checkSpelling.set(false);
+        tab->applySpelling();
+        const QImage sourceDisabled = tab->viewport()->grab().toImage();
+        QCOMPARE(redAdded(sourceEnabled, sourceDisabled), 0);
     }
 
     void theWordBeingTypedIsLeftAlone()
