@@ -35,7 +35,21 @@ jobs:
           cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
           cmake --build build --parallel 2
       - name: Test
+        id: tests
         run: ctest --test-dir build --output-on-failure
+      - name: Diagnose assistant pane failure
+        if: ${{ failure() && steps.tests.outcome == 'failure' }}
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          if ! grep -qE '^[0-9]+:assistantpane$' build/Testing/Temporary/LastTestsFailed.log; then
+            exit 0
+          fi
+          sudo apt-get install -y valgrind
+          cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=RelWithDebInfo
+          cmake --build build --target assistant_pane_test --parallel 2
+          valgrind --track-origins=yes --error-limit=no --leak-check=no \
+            --num-callers=30 ./build/assistant_pane_test -nocrashhandler
       - name: Check large-document performance
         env:
           QT_QPA_PLATFORM: offscreen
