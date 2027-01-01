@@ -254,6 +254,51 @@ private slots:
         QCOMPARE(spy.size(), 1);
     }
 
+    void replacingAHighlightedDocument_data()
+    {
+        QTest::addColumn<bool>("flash");
+        QTest::newRow("persistent") << false;
+        QTest::newRow("flash") << true;
+    }
+
+    void replacingAHighlightedDocument()
+    {
+        QFETCH(bool, flash);
+        auto tab = open(QStringLiteral("One\n\nTwo\n"));
+        if (flash)
+            tab->replaceMarkdown(QStringLiteral("One\n\nTwo changed\n"));
+        else
+            tab->showChangesSince(QStringLiteral("One\n\nOld\n"));
+        QCOMPARE(tab->showsChanges(), !flash);
+
+        const QString path = m_dir.filePath(QStringLiteral("other.md"));
+        QFile file(path);
+        QVERIFY(file.open(QIODevice::WriteOnly));
+        QCOMPARE(file.write("# Next\n\nNew content\n"), 20);
+        file.close();
+        QString error;
+        QVERIFY2(tab->load(path, &error), qPrintable(error));
+        QVERIFY(!tab->showsChanges());
+        QVERIFY(tab->extraSelections().isEmpty());
+        QCOMPARE(tab->markdown(), QStringLiteral("# Next\n\nNew content\n"));
+        tab->showChangesSince(QStringLiteral("# Next\n\nOld content\n"));
+        QCoreApplication::processEvents();
+        QVERIFY(tab->showsChanges());
+        QCOMPARE(tab->extraSelections().size(), 1);
+    }
+
+    void clearingAHighlightedDocument()
+    {
+        auto tab = open(QStringLiteral("One\n\nTwo changed\n"));
+        tab->showChangesSince(QStringLiteral("One\n\nTwo\n"));
+        QVERIFY(tab->showsChanges());
+        tab->document()->clear();
+        tab->insertPlainText(QStringLiteral("New text"));
+        QCoreApplication::processEvents();
+        QVERIFY(!tab->showsChanges());
+        QCOMPARE(tab->toPlainText(), QStringLiteral("New text"));
+    }
+
     void changesOfEveryKindAreMarked_data()
     {
         QTest::addColumn<QString>("before");

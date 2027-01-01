@@ -200,8 +200,13 @@ void DocumentTab::watchDocument(QTextDocument *doc)
         emit modifiedStateChanged();
     });
     connect(doc, &QTextDocument::contentsChange, this, [this, doc](int, int removed, int added) {
-        if ((removed || added) && !m_restyling)
+        if ((removed || added) && !m_restyling) {
+            if (!m_changes.isEmpty()) {
+                // clear() temporarily unregisters its cursors while emitting this signal.
+                QTimer::singleShot(0, this, [changes = m_changes] { Q_UNUSED(changes); });
+            }
             hideChanges();
+        }
         if ((removed || added) && doc == m_renderedDoc)
             m_referencesTimer->start();
         // Clicking a checkbox edits what is already in view.
@@ -820,6 +825,7 @@ void DocumentTab::install(const QString &path, const QString &markdown, const st
     m_fileDigest.clear();
     readMetadata();
     m_images->recheck();
+    hideChanges();
     m_applyingNonUserEdit = true;
     md::renderToDocument(md::parseDocument(markdown), m_renderedDoc, m_surfaceStyle);
     m_applyingNonUserEdit = false;
