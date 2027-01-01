@@ -165,7 +165,7 @@ of its states, from the first visit to a failed request.
 - Optional, found when the app runs: Hunspell 1.6+ with a dictionary (spelling)
   and `pdftotext` from poppler-utils (PDF attachments). The Flatpak brings
   `pdftotext`
-- For Flatpak: Flatpak, `org.flatpak.Builder`, and the KDE 6.11 runtime and SDK
+- For Flatpak: Flatpak, `org.flatpak.Builder`, and the KDE 6.12 runtime and SDK
 
 ## Build
 
@@ -185,8 +185,9 @@ flatpak run --user --unshare=network --nofilesystem=host:reset io.github.rb81.do
 ```
 
 The build command uses the configured `flathub-dev` remote for the SDK and
-runtime. The final command disables network access for the test run; omit
-`--unshare=network` to test the writing assistant.
+runtime. It builds the Git tag and commit pinned in the manifest, not the
+current checkout. The final command disables network access for the test run;
+omit `--unshare=network` to test the writing assistant.
 
 Settings are kept in
 `~/.var/app/io.github.rb81.downword/config/downword.app/Downword.conf`. While the
