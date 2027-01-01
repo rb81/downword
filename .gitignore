@@ -8,5 +8,13 @@ repo/
 .idea/
 CMakeUserPresets.json
 *.user
+*.swp
+*~
+*.log
 .DS_Store
+Thumbs.db
 .env
+.env.*
+!.env.example
+*.key
+*.pem
